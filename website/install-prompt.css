@@ -1,0 +1,8 @@
+.cp-install[hidden],.cp-install [hidden]{display:none!important}
+.cp-install{display:none}
+@media (max-width:767px) and (pointer:coarse){
+.cp-install:not([hidden]){display:block;position:fixed;top:calc(12px + env(safe-area-inset-top, 0px));right:calc(12px + env(safe-area-inset-right, 0px));z-index:850}
+.cp-install button{display:grid;place-items:center;width:42px;height:42px;border:1px solid #d5e1ee;border-radius:12px;background:white;color:#174b80;box-shadow:0 2px 8px #0002;cursor:pointer;margin-left:auto}
+.cp-install #cpInstallHelp{position:absolute;right:0;top:48px;width:190px;padding:10px;background:white;color:#334155;border-radius:10px;box-shadow:0 2px 8px #0002;font-size:12px;line-height:1.4}
+}
+@media (display-mode:standalone){.cp-install{display:none!important}}

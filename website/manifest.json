@@ -1,12 +1,12 @@
-﻿{
-  "name": "Course Finder",
-	"short_name": "Course Finder",
-  "description": "Find Art of Living Happiness Programs near you across India.",
+{
+  "name": "CoursePanda",
+	"short_name": "CoursePanda",
+  "description": "Find Art of Living courses and Ashram programmes across India.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f5f7fb",
-  "theme_color": "#1d7ed0",
+  "background_color": "#f3f7f5",
+  "theme_color": "#f3f7f5",
   "icons": [
     {
       "src": "icons/icon-192.png",

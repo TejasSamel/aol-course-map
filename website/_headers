@@ -1,0 +1,7 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(self), microphone=(self), camera=()
+  Content-Security-Policy: default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' https://www.googletagmanager.com 'sha256-BB0Ha0/S0zKLZMR3jAhY7YRFzKnYqKI+lCpQKHn1TLI=' 'sha256-yuyeXFBYaaLp8uFr0ww3Py/p13Y1d47Rc4l78lWKKsk=' 'sha256-gE4TMT9EQdL5oNz1olDU/LBcIpMdRa5wOeSabx8zkIU='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.tile.openstreetmap.org https://www.artofliving.org https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; worker-src 'self'; manifest-src 'self'
+

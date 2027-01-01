@@ -14,18 +14,18 @@
     "programs_url": "https://programs.vvmvp.org/ashrams/triveni"
   },
   {
-    "name": "AOL Rishikesh",
+    "name": "Rishikesh Ashram",
     "city": "Rishikesh",
-    "latitude": 30.11158959989916,
-    "longitude": 78.30854174454424,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0110"
+    "latitude": 30.1114226,
+    "longitude": 78.3081555,
+    "programs_url": "https://programs.vvmvp.org/ashrams/rishikesh/"
   },
   {
-    "name": "Ved Niketan",
+    "name": "Ved Niketan Rishikesh",
     "city": "Rishikesh",
     "latitude": 30.115830882754647,
     "longitude": 78.3120921154618,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0115"
+    "programs_url": "https://programs.vvmvp.org/ashrams/rishikesh/"
   },
   {
     "name": "Nagpur Ashram",
@@ -67,21 +67,21 @@
     "city": "Bodhgaya",
     "latitude": 24.645621072068685,
     "longitude": 84.95654432897382,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0118"
+    "programs_url": "https://programs.vvmvp.org/ashrams/bodhgaya/"
   },
   {
     "name": "Tehri Ashram",
     "city": "Tehri",
     "latitude": 30.297424551540843,
     "longitude": 78.47373089976178,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0124"
+    "programs_url": "https://programs.vvmvp.org/ashrams/tehri/"
   },
   {
-    "name": "Mysuru Ashram",
+    "name": "Mysore Ashram",
     "city": "Mysore",
     "latitude": 12.28891048339321,
     "longitude": 76.69985562433097,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0119"
+    "programs_url": "https://programs.vvmvp.org/ashrams/mysore/"
   },
   {
     "name": "Jaipur Ashram",
@@ -95,42 +95,42 @@
     "city": "Kosi",
     "latitude": 27.82324808423397,
     "longitude": 77.42294889895963,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0114"
+    "programs_url": "https://programs.vvmvp.org/ashrams/kosi/"
   },
   {
-    "name": "Trivandrum",
+    "name": "Trivandrum Ashram",
     "city": "Trivandrum",
     "latitude": 8.527754194969038,
     "longitude": 76.98177575337269,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0106"
+    "programs_url": "https://programs.vvmvp.org/ashrams/trivandrum/"
   },
   {
     "name": "Kalady Ashram",
     "city": "Kalady",
     "latitude": 10.182505590401117,
     "longitude": 76.49708189380299,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0112"
+    "programs_url": "https://programs.vvmvp.org/ashrams/kalady/"
   },
   {
     "name": "Moodadi Ashram",
     "city": "Moodadi",
     "latitude": 11.464037321360884,
     "longitude": 75.6601613080356,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0120"
+    "programs_url": "https://programs.vvmvp.org/ashrams/moodadi/"
   },
   {
     "name": "Kollam Ashram",
     "city": "Kollam",
     "latitude": 8.8950830972737,
     "longitude": 76.57311352262741,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0127"
+    "programs_url": "https://programs.vvmvp.org/ashrams/kollam/"
   },
   {
     "name": "Guwahati Ashram",
     "city": "Guwahati",
     "latitude": 26.172721345402508,
     "longitude": 91.69141915293862,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0104"
+    "programs_url": "https://programs.vvmvp.org/ashrams/guwahati/"
   },
   {
     "name": "Diphu Ashram",
@@ -142,9 +142,11 @@
   {
     "name": "Bengal Ashram",
     "city": "Andal",
-    "latitude": 23.738099550968947,
-    "longitude": 87.5874386967757,
-    "programs_url": "https://www.facebook.com/srisribengalashram.kajora"
+    "latitude": 23.5829537,
+    "longitude": 87.1722037,
+    "programs_url": "https://www.facebook.com/srisribengalashram.kajora",
+    "address": "Plot No. 7789 bearing No. 3401, Andal, Rajhat, Paschim Bardhaman, West Bengal, India, 713321",
+    "location_verified_from": "Art of Living registration event 1045943"
   },
   {
     "name": "Siliguri Ashram",
@@ -165,6 +167,20 @@
     "city": "Cuttack",
     "latitude": 20.452577351584555,
     "longitude": 85.80032334534707,
-    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0126"
+    "programs_url": "https://programs.vvmvp.org/ashrams/ssugurukul/"
+  },
+  {
+    "name": "Farrukhabad Gurukul Ashram",
+    "city": "Farrukhabad",
+    "latitude": 27.3937886,
+    "longitude": 79.6288678,
+    "programs_url": "https://programs.vvmvp.org/ashrams/farrukhabad/"
+  },
+  {
+    "name": "Amravati Ashram",
+    "city": "Amravati",
+    "latitude": 20.8524481,
+    "longitude": 77.811942,
+    "programs_url": "https://register.vvmvp.org/ekam/index.php/public/campus/index/0128"
   }
 ]

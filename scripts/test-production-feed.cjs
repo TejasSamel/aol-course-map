@@ -1,0 +1,15 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const {isValidCourseFeed, validateTransition} = require('./validate-production-feed.cjs');
+const feed = JSON.parse(fs.readFileSync('website/course_map_data.json','utf8'));
+assert.ok(isValidCourseFeed(feed));
+assert.doesNotThrow(()=>validateTransition(feed,feed));
+assert.throws(()=>validateTransition(feed,{...feed,schema_version:2}));
+assert.throws(()=>validateTransition(feed,{...feed,courses:[]}));
+const courses = feed.courses.slice(0,Math.floor(feed.courses.length/2));
+assert.throws(()=>validateTransition(feed,{...feed,courses,counts:{...feed.counts,regular:courses.length,total:courses.length+feed.counts.ashram}}));
+const records = feed.ashram_programmes.records.slice(0,Math.floor(feed.counts.ashram/2));
+assert.throws(()=>validateTransition(feed,{...feed,ashram_programmes:{records},counts:{...feed.counts,ashram:records.length,total:feed.counts.regular+records.length}}));
+if (feed.ashram_source_updated_at) assert.throws(()=>validateTransition(feed,{...feed,ashram_source_updated_at:'2000-01-01'}));
+console.log('Production data transition guards passed');
