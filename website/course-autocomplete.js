@@ -37,8 +37,11 @@
       }
       const next = new Set();
       for (const [key, group] of groups) {
-        const marker = getOrCreateAshramMarker(key, group.name, group.entries, false, false);
-        if (activeAshramMapMarkers.has(marker)) continue;
+        // Do not mutate the main result marker (including its popup) during
+        // regional synchronization. Its presentation is owned by renderMarkers.
+        const cached = ashramMarkerCache.get(key);
+        if (cached && activeAshramMapMarkers.has(cached)) continue;
+        const marker = getOrCreateAshramMarker(key, group.name, group.entries, ashramMarkerPresentation(map.getZoom()), false);
         next.add(marker);
         if (!map.hasLayer(marker)) map.addLayer(marker);
       }
@@ -93,7 +96,7 @@
       for (const button of [...menu.querySelectorAll(".city-suggestion")]) {
         const label = suggestionCityLabel(tidyPlace(button.textContent));
         const key = label.toLowerCase();
-        if (!label || seen.has(key)) { button.remove(); continue; }
+        if (!label || seen.has(key) || /\bashram(?:am)?\b/i.test(label)) { button.remove(); continue; }
         seen.add(key);
         if (label !== button.textContent) {
           const replacement = button.cloneNode(true);
@@ -103,31 +106,17 @@
         }
       }
     };
-    let teacherSource = null, teacherSuggestions = [];
     function suggestTeachers(query, smart) {
       const raw = clean(query);
       const combined = raw.match(/^(.+?)\s+(?:with|by)\s+(.+)$/i);
-      if (!combined && (/\bin\b/i.test(raw) || smart?.category || smart?.state || smart?.isNearMe ||
-          smart?.district || smart?.isAshramSearch || smart?.pincode || smart?.registrationUrl ||
+      const explicit = raw.match(/^(?:with|by|teacher|instructor)\s+(.+)$/i);
+      if (!combined && !explicit && (/\bin\b/i.test(raw) || smart?.category || smart?.state || smart?.isNearMe ||
+          smart?.district || smart?.isAshramSearch || smart?.pincode || smart?.registrationUrl || smart?.ambiguousCityPrefix ||
           (smart?.location && exactSearchCity(raw)))) return [];
       if (combined && !parseSmartCourseSearch(combined[1])?.category) return [];
-      const term = normalizeTeacherSearchName(combined ? combined[2] : raw);
-      if (term.length < 3) return [];
-      if (teacherSource !== allCourses) {
-        teacherSource = allCourses;
-        const names = new Map();
-        for (const row of allCourses) {
-          if (!getCoursePresentation(row)) continue;
-          for (const part of clean(row.teachers).split(/[,;|&]+/)) {
-            const name = tidyPlace(part), key = normalizeTeacherSearchName(name);
-            if (key.length >= 3 && !names.has(key)) names.set(key, name);
-          }
-        }
-        teacherSuggestions = [...names].map(([key,name]) => ({key,name}));
-      }
-      return teacherSuggestions.filter(({key}) => key.startsWith(term) || key.split(/\s+/).some(word => word.startsWith(term)))
-        .sort((a,b) => Number(!a.key.startsWith(term))-Number(!b.key.startsWith(term)) || a.name.localeCompare(b.name))
-        .slice(0,8).map(({name}) => combined ? combined[1] + " with " + name : name);
+      const term = combined ? combined[2] : explicit ? explicit[1] : raw;
+      return rankedTeacherSuggestions(term).map(({name})=>
+        combined ? combined[1] + " with " + name : explicit ? "Teacher " + name : name);
     }
     function appendNamedSuggestions(suggestions) {
       const menu = document.getElementById("citySuggestions");
@@ -135,6 +124,7 @@
       if (!suggestions.length) return;
       const existing = new Set([...menu.children].map(node => clean(node.textContent).toLowerCase()));
       for (const suggestion of suggestions) {
+        if (/\bashram(?:am)?\b/i.test(suggestion)) continue;
         if (existing.has(suggestion.toLowerCase())) continue;
         const button = document.createElement("button");
         button.type = "button";
@@ -144,23 +134,24 @@
         button.addEventListener("click", event => chooseCitySuggestion(suggestion, event));
         menu.appendChild(button);
       }
-      openCitySuggestions(menu);
+      if (menu.children.length) openCitySuggestions(menu);
+      else closeCitySuggestions();
     }
     const fallback = (query, smart) => {
       const teachers = suggestTeachers(query, smart);
       const menu = document.getElementById("citySuggestions");
       const term = clean(query).toLocaleLowerCase();
       if (teachers.length && menu) {
-        const cities = citySuggestionIndex
-          .filter(({city}) => city.toLocaleLowerCase().startsWith(term))
-          .map(({city}) => suggestionCityLabel(tidyPlace(city)));
+        const cities = !/\b(?:with|by|teacher|instructor)\b/i.test(query)
+          ? literalCitySuggestionNames(query).map(suggestionCityLabel).filter(name=>name.toLocaleLowerCase().split(/\s+/).some(word=>word.startsWith(term)) || name.toLocaleLowerCase().startsWith(term)) : [];
         menu.innerHTML = "";
         activeCitySuggestion = -1;
-        appendNamedSuggestions([...new Set(cities), ...teachers]);
+        appendNamedSuggestions([...new Set([...teachers, ...cities])]);
         return;
       }
       original(query, smart);
       cleanCityMenu();
+      if (menu && !menu.children.length) closeCitySuggestions();
       if (!hasNonCitySearchIntent(smart) && !smart?.teacher && menu && !menu.children.length) {
         appendNamedSuggestions([...new Set(locationSuggestionNames(query).map(suggestionCityLabel))]);
       }
@@ -185,7 +176,7 @@
           for(const row of allCourses) {
             if(getCoursePresentation(row)?.category!==parsed.category || !dateFilterMatches(row))continue;
             const key=exactSearchCity(row.city,false);
-            if(key)counts.set(key,(counts.get(key)||0)+1);
+            if(key && !/\bashram(?:am)?\b/i.test(key))counts.set(key,(counts.get(key)||0)+1);
           }
           const ranked=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,8);
           for (const [key] of ranked) {
@@ -210,14 +201,7 @@
       const term = match[2].toLowerCase().trim();
       if (!course?.category || !term.length || /\b(?:or|with|by|from|after|before)\b/i.test(term) ||
           canonicalSearchState(term)) return fallback(query, smart);
-      const names = new Map(locationSuggestionNames(term).map(name => [name.toLowerCase(),name]));
-      for (const row of allCourses) {
-        if (row.is_ashram_programme) {
-          const name = clean(row.ashram_registry_name || row.ashram_name);
-          const label = tidyPlace(name);
-          if (label) names.set(label.toLowerCase(), label);
-        }
-      }
+      const names = new Map(locationSuggestionNames(term).filter(name=>!/\bashram(?:am)?\b/i.test(name)).map(name => [name.toLowerCase(),name]));
       const aliases = new Set(prefixSearchCities(term));
       const resolved = exactSearchCity(term) || fuzzySearchCity(term,true);
       const candidates = [...names.values()].filter(name =>
@@ -289,7 +273,7 @@
   const summary = document.getElementById("selectedCourseSummary");
   const options = document.getElementById("courseFilterOptions");
   if (!summary || !options) return;
-  const shortNames = {"Happiness Program":"HP","Advance Meditation Program":"AMP","Sahaj Samadhi":"Sahaj","Kids Programs":"Kids","Sri Sri Yoga Courses":"Yoga"};
+  const shortNames = {"Happiness Program":"HP","Advance Meditation Program":"AMP","Sahaj Samadhi":"Sahaj","Kids Programs":"Kids","Sri Sri Yoga Courses":"SSY"};
   function refreshSummary() {
     const boxes = Array.from(options.querySelectorAll("input[data-course-category]"));
     const selected = boxes.filter(box => box.checked);

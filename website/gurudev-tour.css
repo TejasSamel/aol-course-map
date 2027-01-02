@@ -1,0 +1,47 @@
+/* Warm, compact visual treatment for the independent India tour map.
+   Portrait: Alex Marculescu, Art of Living Creative, CC0 1.0.
+   https://commons.wikimedia.org/wiki/File:Sri_Sri_Ravi_Shankar_in_2026.jpg */
+body.gurudev-tour-active {
+  --tour-ink:#543b32; --tour-date:#6e513a; --tour-gold:#bd8f53; --tour-paper:#fffdf7;
+}
+body.gurudev-tour-active #mapPandaMascot,
+body.gurudev-tour-active #map .leaflet-marker-pane,
+body.gurudev-tour-active #map .leaflet-shadow-pane,
+body.gurudev-tour-active #map .leaflet-tooltip-pane,
+body.gurudev-tour-active #map .leaflet-popup-pane,
+body.gurudev-tour-active #map .leaflet-overlay-pane,
+body.gurudev-tour-active #map .tour-hide-course-pane { display:none!important; }
+#gurudevTourStatus { margin:0; text-align:center; padding:4px 0 0; font-size:11px; color:#795b32; }
+#gurudevTourStatus[hidden] { display:none!important; }
+.tour-map-label--region { border-style:dashed!important; }
+.tour-map-marker { background:none!important; border:0!important; overflow:visible; pointer-events:none!important; }
+.tour-map-label {
+  position:absolute; left:0; top:0; display:flex; align-items:center; gap:5px;
+  width:max-content; max-width:158px; padding:3px 6px 3px 4px;
+  background:var(--tour-paper); border:1px solid #caa671; border-radius:11px;
+  box-shadow:0 2px 5px #543b321a; color:var(--tour-ink);
+}
+.tour-map-label img {
+  width:25px; height:25px; border-radius:50%; flex:none;
+  object-fit:cover; object-position:50% 32%; border:1px solid #fffdf7;
+  box-shadow:0 0 0 1px #c99f65;
+}
+.tour-map-label-body { min-width:0; display:flex; flex-direction:column; line-height:1.22; }
+.tour-map-label strong { font-size:11px; font-weight:750; letter-spacing:.05px; }
+.tour-map-label small {
+  font-size:9.5px; font-weight:540; color:var(--tour-date); display:flex; flex-direction:column; align-items:flex-start;
+  row-gap:1px; white-space:normal; overflow-wrap:normal;
+  font-variant-numeric:tabular-nums;
+}
+.tour-date-range { white-space:nowrap; max-width:100%; }
+.tour-date-long { white-space:normal; }
+.tour-map-leader {
+  position:absolute; left:0; top:0; height:1px;
+  background:repeating-linear-gradient(90deg,#a98150 0 2px,transparent 2px 4px);
+  opacity:.72; transform-origin:left center; pointer-events:none;
+}
+.tour-map-anchor {
+  position:absolute; left:-2px; top:-2px; width:4px; height:4px;
+  background:#b38a54; border-radius:50%; box-shadow:0 0 0 1px #fffdf7;
+}
+.tour-map-marker [hidden] { display:none; }

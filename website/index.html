@@ -10,7 +10,9 @@
   <meta property="og:title" content="CoursePanda | Art of Living Courses in India" />
   <meta property="og:description" content="Find Art of Living courses and Ashram programmes across India." />
   <meta name="twitter:card" content="summary" />
-  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
   <link rel="apple-touch-icon" href="icons/icon-192.png" />
 	<link rel="manifest" href="manifest.json" />
 	<meta name="theme-color" content="#f3f7f5" />
@@ -335,27 +337,6 @@
     flex:0 0 10px; box-shadow:0 0 0 3px rgba(16,24,40,.06);
   }
   #courseFilterOptions { min-height:0; overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#cbd5e1 transparent; }
-  .date-filter-card { min-width:0; }
-  .date-filter-trigger {
-    width:100%; min-width:0; height:58px; padding:0 12px;
-    justify-content:center; gap:0; font-size:13px; white-space:nowrap;
-    border-radius:16px; background:#f1f7fc; border-color:#d5e5f1;
-    color:#245b80;
-  }
-  .date-filter-trigger::before { display:none; }
-  .date-filter-trigger::after { display:block; content:"⌄"; color:#245b80; font-size:19px; line-height:1; margin-left:8px; }
-  .date-filter-trigger[aria-expanded="true"] { border-color:#75add4; background:#eaf4fb; }
-  .date-filter-trigger[aria-expanded="true"]::after { content:"⌃"; }
-
-  .date-filter-menu { min-width:220px; }
-  .date-filter-presets { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
-  .date-filter-presets button, .date-filter-custom button { border:1px solid #dce6ef; border-radius:9px; background:#f8fafc; color:#344054; padding:9px 7px; font:inherit; font-size:12px; font-weight:650; cursor:pointer; }
-  .date-filter-presets button.active { background:#eaf4ff; border-color:#8fc2ec; color:#155b91; }
-  .date-filter-custom { display:grid; gap:7px; margin-top:12px; padding-top:10px; border-top:1px solid #edf0f4; }
-  .date-filter-custom > span { font-size:12px; font-weight:750; color:#344054; }
-  .date-filter-custom label { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:12px; color:#667085; }
-  .date-filter-custom input { min-width:0; width:145px; padding:6px; border:1px solid #d9e1ea; border-radius:7px; font:inherit; color:#344054; }
-  .date-filter-custom button { background:#1d7ed0; border-color:#1d7ed0; color:#fff; }
   .course-filter-menu-header {
     display:flex; align-items:center; justify-content:space-between; gap:8px;
     padding:3px 4px 9px; color:#344054; font-size:12px; font-weight:700;
@@ -782,8 +763,7 @@
       background: #fff url("data:image/jpeg;base64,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") center / cover no-repeat;
       box-shadow: 0 0 0 1px #236b75, 0 3px 7px rgba(18,47,63,.32);
     }
-    /* Individual campus cards: Leaflet retains the real geographic anchor.
-       Only the photo/name card moves in screen space to avoid collisions. */
+    /* Individual campus cards remain anchored at their geographic coordinates. */
     .ashram-map-marker-wrap { background: none !important; border: 0 !important; overflow: visible; pointer-events: none !important; }
     .ashram-map-marker-card {
       position: absolute; display: flex; align-items: center; gap: 4px;
@@ -804,16 +784,45 @@
     /* Compact nationwide phone labels; full photo cards remain on larger screens. */
     @media (max-width: 600px) {
       .ashram-map-marker-card { min-height: 24px; max-width: 110px; gap: 3px; padding: 2px 5px 2px 3px; border-radius: 9px; }
-      .ashram-map-marker-card .ashram-map-marker-pin { width: 15px; height: 15px; border: 1px solid #fff; background: #236b75; box-shadow: none; }
+      .ashram-map-marker-card .ashram-map-marker-pin { width: 15px; height: 15px; border: 1px solid #fff; box-shadow: 0 0 0 1px #b8c7b2; }
       .ashram-map-marker-card strong { font-size: 10px; }
       .ashram-map-marker-card small { font-size: 9px; }
-      .ashram-map-marker-leader { height: 1px; opacity: .55; }
+
       .ashram-map-marker-card--dense { max-width: 92px; min-height: 22px; }
     }
     .ashram-map-marker-wrap:focus-visible .ashram-map-marker-card { outline: 2px solid #236b75; }
-    .ashram-map-marker-anchor { position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; background: #17634e; box-shadow: 0 0 0 1px #fff; pointer-events: none; }
-    .ashram-map-marker-leader { position: absolute; left: 0; top: 0; height: 1.5px; background: #236b75; transform-origin: left center; pointer-events: none; }
-    .ashram-map-marker-anchor[hidden], .ashram-map-marker-leader[hidden] { display: none; }
+
+
+
+    /* Campus overview: one low-profile label, distinct from amber course clusters.
+       The smaller footprint leaves more of the map visible and reduces displacement. */
+    .ashram-map-marker-card--compact {
+      min-height: 23px; max-width: 154px; gap: 4px; padding: 3px 6px;
+      background: #fffef9; color: #344c37; border: 1px solid #b8c7b3;
+      border-radius: 7px; box-shadow: 0 1px 3px #344c371a;
+    }
+    .ashram-map-marker-card--compact .ashram-map-marker-pin {
+      width: 15px; height: 15px; border: 1px solid #fff; background: #fff url("data:image/jpeg;base64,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") center / cover no-repeat; box-shadow: 0 0 0 1px #b8c7b2;
+    }
+    .ashram-map-marker-card--compact .ashram-map-marker-bubble {
+      flex-direction: row; align-items: center; gap: 4px;
+    }
+    .ashram-map-marker-card--compact strong { font-size: 11px; font-weight: 700; }
+    .ashram-map-marker-card--compact small {
+      flex: 0 0 auto; padding: 1px 3px; border-radius: 4px;
+      background: #e8eee3; color: #40593f; font-size: 9px; font-weight: 700;
+      font-variant-numeric: tabular-nums; line-height: 1.25;
+    }
+    .ashram-map-marker-card--compact.ashram-map-marker-card--dense {
+      min-height: 21px; gap: 3px; padding: 2px 4px;
+    }
+    .ashram-map-marker-card--compact.ashram-map-marker-card--dense strong { font-size: 10px; }
+    @media (max-width: 600px) {
+      .ashram-map-marker-card--compact { max-width: 122px; min-height: 22px; padding: 3px 5px; }
+      .ashram-map-marker-card--compact strong { font-size: 10px; }
+      .ashram-map-marker-card--compact.ashram-map-marker-card--dense { min-height: 20px; }
+    }
+
     .ashram-map-marker-card .nearby-map-tag { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); }
     /* Shared Ashram programme design — airy ivory, teal and saffron. */
     .ashram-programme-popup .leaflet-popup-content-wrapper {
@@ -1155,13 +1164,7 @@
         min-width:0;
         justify-self:start;
       }
-      /* Date filtering remains available on larger screens; remove its
-         large trigger from the compact phone layout as requested. */
-      .top-panel .date-filter-card {
-        display:none;
-      }
-      .top-panel .course-filter-trigger,
-      .top-panel .date-filter-trigger {
+      .top-panel .course-filter-trigger {
         width:100%;
         justify-content:space-between;
       }
@@ -2161,24 +2164,16 @@
     .top-panel .map-actions { gap:0; }
     .top-panel .map-action { background:transparent; border:0; box-shadow:none; border-radius:10px; min-height:44px; }
     .top-panel .map-action-label { line-height:1.15; font-weight:600; text-align:center; }
-    .top-panel #ashramCoursesBtn .map-action-label { display:flex; align-items:center; gap:6px; }
     .top-panel .search-combo { width:100%; box-sizing:border-box; border-radius:12px; box-shadow:none; }
     .top-panel .search-combo .course-filter-card,.top-panel .search-combo .course-filter-trigger { border-radius:11px 0 0 11px; }
     .top-panel .search-combo .search-card { border-radius:0 11px 11px 0; }
     .top-panel .count-pill { justify-self:center !important; margin:0 auto; background:transparent; border:0; box-shadow:none; color:#687a74; text-align:center; max-width:100%; }
     @media(max-width:360px) { .top-panel { padding:6px !important; } .top-panel .map-action { gap:3px; padding:3px; } }
     .top-panel { grid-template-areas:"actions" "search" "summary" "head" !important; }
-    .selected-course-summary { grid-area:summary; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:4px 9px; min-width:0; max-width:100%; font-size:11px; line-height:1.35; color:#37332f; }
-    .selected-course-summary[hidden], .top-panel:has(#courseFilterMenu.open) .selected-course-summary { display:none; }
-    .top-panel:has(.selected-course-summary[hidden]), .top-panel:has(#courseFilterMenu.open) { grid-template-areas:"actions" "search" "head" !important; }
-    .selected-course-summary .summary-prefix { color:#687a74; }
-    .selected-course-summary .summary-item { display:inline-flex; align-items:center; gap:4px; white-space:nowrap; }
-    .selected-course-summary .summary-dot { width:7px; height:7px; border-radius:50%; flex:none; }
-    @media(max-width:360px) { .selected-course-summary { gap:3px 7px; } }
     /* Float two compact independent shortcuts directly above the bottom dock.
        Their position follows the dock's actual height, including filter summary. */
     .top-panel { grid-template-areas:"search" "summary" "head" !important; }
-    .top-panel:has(.selected-course-summary[hidden]), .top-panel:has(#courseFilterMenu.open) {
+    .top-panel:has(#courseFilterMenu.open) {
       grid-template-areas:"search" "head" !important;
     }
     .top-panel .map-actions {
@@ -2193,8 +2188,6 @@
     }
     .top-panel #nearMeBtn .map-action-btn { width:30px; height:30px; flex-basis:30px; }
     .top-panel #nearMeBtn .map-action-label { text-align:left; font-size:11px; line-height:1.15; }
-    .top-panel #ashramCoursesBtn .map-action-label { font-size:11px; text-align:left; }
-    .top-panel .map-actions #ashramCoursesBtn[data-active="true"] { background:#e6f3eb; border-color:#6da698; }
     .top-panel:has(#citySuggestions.open) .map-actions,
     .top-panel:has(#courseFilterMenu.open) .map-actions { visibility:hidden; pointer-events:none; }
     .top-panel:has(#citySuggestions.open) .map-actions .map-action,
@@ -3049,72 +3042,272 @@
     .regular-course-popup a.leaflet-popup-close-button,
     .ashram-programme-popup a.leaflet-popup-close-button { color:#a85524; }
 
-    /* Shared control stack: shortcuts and dock participate in the same grid.
-       Keep the existing separate floating surfaces and seven-pixel gap. */
+    /* Single compact floating dock with the location shortcut inside the search row. */
     .top-panel,
-    .top-panel:has(.selected-course-summary[hidden]),
     .top-panel:has(#courseFilterMenu.open) {
-      grid-template-areas:"actions" "dock" !important;
+      grid-template-areas:"dock" !important;
       padding:0 !important; border:0; border-radius:0;
       background:transparent; box-shadow:none; pointer-events:none;
-    }
-    .top-panel .map-actions {
-      position:static; grid-area:actions; min-width:0;
-      margin:0; justify-self:stretch !important;
     }
     .course-control-dock {
       grid-area:dock; position:relative; display:grid;
       grid-template-columns:minmax(0,1fr);
-      grid-template-areas:"search" "summary" "head";
-      align-items:center; gap:7px; min-width:0;
+      grid-template-areas:"search" "filters";
+      align-items:center; gap:5px; min-width:0;
       padding:8px; border:1px solid #e5dbce; border-radius:20px;
-      background:#fdfbf8; box-shadow:0 4px 18px #253d4326;
+      background:#fffdfb; box-shadow:0 4px 18px #253d431c;
       pointer-events:auto;
     }
-    .top-panel:has(.selected-course-summary[hidden]) .course-control-dock,
     .top-panel:has(#courseFilterMenu.open) .course-control-dock {
-      grid-template-areas:"search" "head";
+      grid-template-areas:"search" "filters";
     }
     @media(max-width:360px) { .course-control-dock { padding:6px; } }
     .course-control-dock .empty-results { bottom:calc(100% + 10px); }
     /* Explicit shared track prevents implicit columns from shrinking the dock. */
     .top-panel,
-    .top-panel:has(.selected-course-summary[hidden]),
     .top-panel:has(#courseFilterMenu.open) {
       grid-template-columns:minmax(0,1fr) !important;
       justify-items:stretch;
     }
     .top-panel > .credit-text { display:none !important; }
-    .top-panel > .course-control-dock,
-    .top-panel > .map-actions {
+    .top-panel > .course-control-dock {
       grid-column:1 / -1; width:100%; min-width:0; max-width:100%;
       box-sizing:border-box; justify-self:stretch !important;
     }
-    /* Equal, left-aligned shortcuts; the unused map area remains interactive. */
-    .top-panel > .map-actions {
-      width:min(144px, 100%); justify-self:start !important;
-      display:grid; grid-template-columns:minmax(0, 1fr); gap:6px;
-      align-items:stretch; justify-content:start; pointer-events:none;
+    .top-panel .search-combo .map-actions {
+      position:static; display:flex; flex:0 0 58px; width:58px; min-width:0;
+      margin:0; gap:0; align-items:center; pointer-events:auto;
     }
-    .top-panel .map-actions .map-action {
+    .top-panel .search-combo .map-actions .map-action {
       box-sizing:border-box; width:100%; height:44px; min-height:44px;
-      justify-content:flex-start; align-items:center; gap:6px; padding:5px 9px;
+      flex-direction:column; justify-content:center; align-items:center;
+      gap:2px; padding:2px 3px; border:0; border-left:1px solid #e5dbce;
+      border-radius:0 11px 11px 0; background:transparent; box-shadow:none;
     }
-    .top-panel .map-actions #nearMeBtn .map-action-btn,
-    .top-panel .map-actions #ashramCoursesBtn .map-action-btn {
-      width:30px; height:30px; flex:0 0 30px;
+    .top-panel .search-combo #nearMeBtn .map-action-btn {
+      width:22px; height:22px; flex:0 0 22px; background:#e9f3ff;
     }
-    .top-panel .map-actions .map-action-label {
-      flex:1 1 auto; min-width:0; text-align:left; line-height:1.15;
+    .top-panel .search-combo #nearMeBtn .near-me-blue-dot { width:15px; height:15px; }
+    .top-panel .search-combo #nearMeBtn .map-action-label {
+      flex:0 0 auto; font-size:10px; text-align:center; line-height:1.05;
     }
-    .top-panel .map-actions #ashramCoursesBtn .map-action-label {
-      justify-content:space-between; gap:6px;
+    .top-panel .search-combo .map-actions .map-action:hover { background:#edf5ff; }
+    @media(max-width:360px) {
+      .top-panel .search-combo .map-actions { flex-basis:48px; width:48px; }
+      .top-panel .search-combo .search-row { padding-left:6px; padding-right:3px; gap:4px; }
     }
     .course-control-dock .search-section,
     .course-control-dock .search-combo { width:100%; min-width:0; }
     .course-control-dock .search-card { flex:1 1 0; min-width:0; }
+    .top-panel .course-control-dock .search-combo .search-card { border-radius:11px; }
+    /* Always-visible course types, in a dedicated row below the search box. */
+    .course-filter-strip {
+      grid-area:filters; min-width:0; max-width:100%;
+      border-top:0; padding-top:0;
+    }
+    .course-filter-strip #courseFilterMenu {
+      display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
+      gap:4px; min-width:0; max-width:100%; overflow:visible;
+      padding:0 0 2px; touch-action:manipulation;
+    }
+    /* Natural wrapping, with the independent switch on its own centered row. */
+    .course-filter-strip #courseFilterOptions {
+      display:flex; flex:0 0 100%; flex-wrap:wrap; justify-content:center; gap:4px; min-width:0;
+    }
+    .course-filter-caption {
+      display:block; flex:0 0 100%; min-width:0; margin:0;
+      text-align:center; color:#435952; font-size:13px; font-weight:750; line-height:1.2;
+    }
+    .course-filter-strip .course-filter-option {
+      position:relative; flex:0 0 auto; box-sizing:border-box;
+      display:flex; align-items:center; justify-content:center;
+      min-height:28px; margin:0; padding:3px 6px; border:1px solid color-mix(in srgb, var(--filter-color) 24%, white);
+      border-radius:999px; background:color-mix(in srgb, var(--filter-color) 9%, white); color:var(--filter-color);
+      font-size:11px; font-weight:700; line-height:1.2; white-space:nowrap;
+      touch-action:manipulation;
+    }
+    .course-filter-strip .course-filter-option:hover {
+      background:color-mix(in srgb, var(--filter-color) 8%, transparent);
+      border-color:var(--filter-color);
+    }
+    .course-filter-strip .course-filter-option:has(input:checked) {
+      background:var(--filter-color); border-color:var(--filter-color); color:#fff;
+    }
+    /* The native radio remains focusable and spans the entire pill. */
+    .course-filter-strip .course-filter-option input {
+      position:absolute; inset:0; width:100%; height:100%; margin:0;
+      opacity:0; cursor:pointer; touch-action:manipulation;
+    }
+    .course-filter-strip .course-filter-option:has(input:focus-visible) {
+      outline:2px solid #1e293b; outline-offset:2px;
+    }
+    .course-filter-strip .dock-heading {
+      /* Keep the live result count accessible without taking map space. */
+      position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+      overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0;
+    }
+    .top-panel .course-filter-strip .count-pill { margin:0; padding:0; min-width:0; }
+    .date-filter-strip {
+      grid-area:dates; min-width:0; border-top:1px solid #e5dbce; padding-top:5px;
+    }
+    .date-filter-strip .date-filter-buttons {
+      display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:center; gap:4px;
+    }
+    .date-filter-caption {
+      color:#435952; font-size:11px; font-weight:700; white-space:nowrap;
+    }
+    .date-filter-strip button {
+      box-sizing:border-box; min-width:0; min-height:28px; padding:4px 3px;
+      border:1px solid #d8e3df; border-radius:8px; background:#f0f7f4;
+      color:#435952; font:inherit; font-size:12px; font-weight:700;
+      line-height:1.2; cursor:pointer; touch-action:manipulation;
+    }
+    .date-filter-strip button[aria-pressed="true"] { background:#236b75; border-color:#236b75; color:#fff; }
+    .date-filter-strip button:focus-visible {
+      outline:2px solid #236b75; outline-offset:2px;
+    }
+
     @media (min-width:801px) {
       .top-panel { width:428px !important; max-width:calc(100vw - 36px) !important; }
+    }
+
+    /* Campus photos stay at their anchor unless a nearby photo needs a small visual offset. */
+    .ashram-map-marker-card {
+      left:-14px; top:0; transform:translateY(-50%);
+      padding:0 6px 0 0; border:0; min-height:28px;
+      border-radius:14px; box-shadow:0 0 0 1px #b7d0c7,0 1px 4px #195b5233;
+    }
+    .ashram-map-marker-card .ashram-map-marker-pin {
+      width:28px; height:28px; flex:0 0 28px; margin:0;
+      border:2px solid #fff; box-shadow:0 0 0 1px #236b75;
+    }
+    .ashram-map-marker-card--overview,
+    .ashram-map-marker-card--pin-only {
+      width:28px; height:28px; min-height:28px; max-width:28px;
+      box-sizing:border-box; padding:0; gap:0; border:0; border-radius:50%;
+      background:transparent; box-shadow:0 1px 4px #195b5266;
+    }
+    .ashram-map-marker-card--overview .ashram-map-marker-pin {
+      width:28px; height:28px; flex:0 0 28px;
+    }
+    .ashram-map-marker-card--pin-only .ashram-map-marker-bubble { display:none; }
+    /* Compact campus popup: same category palette as the map. */
+    .panda-held-card .ashram-local-filters { gap:4px; padding:5px 7px; }
+    .panda-held-card .ashram-local-filters button {
+      color:var(--filter-color); border-color:var(--filter-color);
+      background:color-mix(in srgb,var(--filter-color) 8%,white);
+      padding:3px 7px; font-size:11px; min-height:30px; line-height:1.25;
+    }
+    .panda-held-card .ashram-local-filters button[aria-pressed="true"] {
+      color:#fff; background:var(--filter-color); border-color:var(--filter-color);
+    }
+    .panda-held-card .ashram-local-filters button:focus-visible { outline:2px solid var(--filter-color); outline-offset:2px; }
+    .panda-held-card .ashram-course-item:not(.ashram-course-item--dual),
+    .panda-held-card .ashram-course-item.ashram-course-item--dual {
+      display:grid; grid-template-columns:minmax(0,1fr) minmax(76px,30%);
+      grid-template-rows:auto; align-items:center; gap:4px 7px; padding:6px 7px 6px 10px;
+      min-height:0; border-radius:9px; border-left:3px solid var(--ashram-course-accent);
+    }
+    .panda-held-card .ashram-course-item::before { content:none; }
+    .panda-held-card .ashram-course-item:not(.ashram-course-item--dual) .ashram-course-info,
+    .panda-held-card .ashram-course-item--dual .ashram-course-info {
+      display:flex; flex-direction:column; grid-column:1; grid-row:1; gap:2px; min-width:0;
+    }
+    .panda-held-card .ashram-course-item .ashram-course-text { padding:0; }
+    .panda-held-card .ashram-course-item .ashram-course-title { font-size:13px; line-height:1.25; }
+    .panda-held-card .ashram-course-item .ashram-course-meta { margin:0; font-size:11px; line-height:1.3; }
+    .panda-held-card .ashram-course-item .course-eligibility { margin:0; font-size:11px; overflow-wrap:anywhere; }
+    .panda-held-card .ashram-course-item:not(.ashram-course-item--dual) .ashram-course-footer,
+    .panda-held-card .ashram-course-item--dual .ashram-course-footer {
+      grid-column:2; grid-row:1; align-self:stretch; justify-self:stretch;
+      display:flex; flex-direction:column; justify-content:center; gap:4px;
+      width:100%; min-width:0; padding:0; background:transparent;
+    }
+    .panda-held-card .ashram-course-item:not(.ashram-course-item--dual) .ashram-course-action,
+    .panda-held-card .ashram-course-item--dual .ashram-course-action {
+      box-sizing:border-box; width:100%; min-width:0; min-height:44px;
+      margin:0; padding:5px 3px; font-size:11px; white-space:normal; overflow-wrap:anywhere;
+    }
+    .panda-held-card .ashram-course-item .ashram-course-accommodation { font-size:10px; }
+    .panda-held-card .ashram-course-columns { grid-template-columns:minmax(0,1fr); gap:5px; }
+    .ashram-programme-popup a.leaflet-popup-close-button { display:none; }
+
+    /* Ashram schedule — bright blue, clean white, a single continuous list.
+       Scoped to campus popups so the map, filter pills and regular popup stay unchanged. */
+    .ashram-programme-popup .panda-held-card {
+      --panda-top:56px; --panda-bottom:20px;
+      --ashram-ink:#183653; --ashram-muted:#51667f; --ashram-blue:#2165ba;
+      --ashram-line:#dce8f5;
+    }
+    .ashram-programme-popup .panda-popup-head { transform:translateX(-50%) scale(.70); }
+    .ashram-programme-popup .panda-popup-foot { width:34px; height:24px; }
+    .ashram-programme-popup .panda-popup-grip .panda-popup-paw { width:24px; height:34px; }
+    .ashram-programme-popup .panda-held-card > .ashram-panel {
+      background:#fff; border:1px solid #a9c9ee; border-radius:18px;
+      box-shadow:0 5px 24px #18477c36; color:var(--ashram-ink);
+    }
+    .ashram-programme-popup .panda-held-card .ashram-panel-heading {
+      background:#245fae; background-image:linear-gradient(120deg,#174e9b,#2d76c7); border-radius:17px 17px 0 0;
+      border-bottom:1px solid #c1d9f5; padding:12px 10px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-panel-heading::before,
+    .ashram-programme-popup .panda-held-card .ashram-panel-heading::after { content:none; }
+    .ashram-programme-popup .panda-held-card .ashram-panel-heading h3 {
+      color:#fff; font-size:17px; font-weight:750; letter-spacing:-.02em;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-local-filters {
+      background:#fff; border-bottom-color:var(--ashram-line);
+    }
+    .ashram-programme-popup .panda-held-card .ashram-panel-list {
+      background:#fff; color:var(--ashram-ink); padding:7px 10px 10px;
+      scrollbar-color:#afc9e7 transparent;
+    }
+    .ashram-programme-popup .ashram-month-group + .ashram-month-group { margin-top:9px; }
+    .ashram-programme-popup .panda-held-card .ashram-month-divider {
+      color:#24538c; background:#e6f0ff; border-radius:6px; padding:5px 8px;
+      font-size:11px; font-weight:700; letter-spacing:.025em; margin:0 0 3px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-month-divider::after { content:none; }
+    .ashram-programme-popup .panda-held-card .ashram-course-columns { gap:0; }
+    .ashram-programme-popup .panda-held-card .ashram-course-item:not(.ashram-course-item--dual),
+    .ashram-programme-popup .panda-held-card .ashram-course-item.ashram-course-item--dual {
+      background:#fff; border:0; border-bottom:1px solid var(--ashram-line);
+      border-radius:0; box-shadow:none; padding:7px 0 7px 10px;
+      grid-template-columns:minmax(0,1fr) minmax(70px,27%); gap:4px 8px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-item:last-child { border-bottom:0; }
+    .ashram-programme-popup .panda-held-card .ashram-course-item::before {
+      content:""; position:absolute; left:0; top:10px; bottom:10px; width:3px;
+      height:auto; background:var(--ashram-course-accent); border-radius:3px; opacity:.85;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-item .ashram-course-title {
+      color:var(--ashram-ink); font-size:13px; font-weight:700; line-height:1.3;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-item .ashram-course-meta {
+      color:var(--ashram-muted); font-size:11px; line-height:1.4;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-item .ashram-course-date-range {
+      color:#365d8d; font-weight:600; gap:4px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-date-range::before {
+      color:#5689c9; flex-basis:10px; width:10px; height:10px; border-radius:2px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-item .ashram-course-action:not(.disabled):not(.ashram-course-accommodation) {
+      background:var(--ashram-blue); color:#fff !important; border:1px solid transparent;
+      border-radius:9px; box-shadow:none; min-height:44px; font-weight:650;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-item .ashram-course-action.ashram-course-accommodation {
+      background:#edf4ff; color:#24538c !important; border:1px solid #c9ddf7;
+      border-radius:9px; box-shadow:none; min-height:44px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-course-action:focus-visible {
+      outline:2px solid var(--ashram-blue); outline-offset:2px;
+    }
+    .ashram-programme-popup .panda-held-card .ashram-panel--single { background:#fff; }
+    @media (max-width:380px), (max-height:520px) {
+      .ashram-programme-popup .panda-held-card { --panda-top:44px; --panda-bottom:18px; }
+      .ashram-programme-popup .panda-popup-head { transform:translateX(-50%) scale(.56); }
+      .ashram-programme-popup .panda-held-card .ashram-panel-heading { padding:9px 8px; }
     }
 
 </style>
@@ -3126,10 +3319,12 @@
   gtag("js", new Date());
   gtag("config", "G-B3FD80G096");
 </script>
+<link rel="stylesheet" href="gurudev-tour.css">
 </head>
 
 <body>
   <div id="map"></div>
+
 <div id="coursePandaInstall" class="cp-install" hidden><button type="button" id="cpInstallAction" aria-label="Install CoursePanda" title="Install CoursePanda"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button><div id="cpInstallHelp" role="status" hidden></div></div>
 
   <div id="mapPandaMascot" role="img" aria-label="Panda holding a sign: I MEDITATE" hidden><span aria-hidden="true"></span></div>
@@ -3152,7 +3347,6 @@
         </div>
       </div>
       <div class="course-control-dock">
-      <div id="selectedCourseSummary" class="selected-course-summary" hidden></div><div class="dock-heading"><h1 class="dock-title">Course Finder</h1><div id="stats" class="count-pill" role="status" aria-live="polite">Loading courses...</div></div>
   <section id="emptyResults" class="empty-results" aria-labelledby="emptyResultsTitle" hidden>
     <h2 id="emptyResultsTitle" aria-live="polite"></h2>
     <p id="emptyResultsNearbyHint" hidden>Nearby alternatives:</p>
@@ -3160,10 +3354,6 @@
   </section>
       <div class="search-section">
         <div class="search-combo">
-        <div class="course-filter-card" id="courseFilterCard">
-          <button id="courseFilterTrigger" class="course-filter-trigger" type="button" aria-label="Filter" aria-expanded="false" aria-controls="courseFilterMenu"><span class="course-filter-trigger-label">Filter</span></button>
-          <div id="courseFilterMenu" class="course-filter-menu" role="group" aria-label="Course filters"><div id="courseFilterOptions"></div></div>
-        </div>
         <div class="search-card">
           <div class="search-row">
             <span class="search-icon" aria-hidden="true"></span>
@@ -3173,21 +3363,30 @@
             <div id="citySuggestions" class="city-suggestions" role="listbox" aria-label="Course, city and teacher suggestions"></div>
           </div>
         </div>
+      <div class="map-actions">
+		
+        <button class="map-action near-me-action" type="button" id="nearMeBtn" title="Courses Near Me" aria-label="Courses Near Me">
+          <span class="map-action-btn" aria-hidden="true"><span class="near-me-blue-dot"></span></span>
+          <span class="map-action-label">Near Me</span>
+        </button>
+
+	  </div>
         
         </div>
       </div>
+      <div class="course-filter-strip" id="courseFilterCard">
+        <div id="courseFilterMenu" role="group" aria-label="Course filters">
+          <div id="courseFilterOptions" role="radiogroup" aria-label="Course type"></div>
+        </div>
+        <div class="dock-heading">
+          <h1 class="dock-title">Course Finder</h1>
+          <div id="stats" class="count-pill" role="status" aria-live="polite">Loading courses...</div>
+        </div>
       </div>
-      <div class="map-actions">
-		<button id="ashramCoursesBtn" class="map-action map-action-shortcut" type="button"
-          role="switch" aria-checked="false" data-active="false" title="Show only Ashram courses">
-          <span class="map-action-btn" aria-hidden="true"><span class="ashram-map-marker-pin"></span></span>
-          <span class="map-action-label"><span>Ashram<br>Courses</span> <span class="ashram-mode-switch" aria-hidden="true"></span></span>
-        </button>
-        <button class="map-action near-me-action" type="button" id="nearMeBtn" title="Courses Near Me" aria-label="Courses Near Me">
-          <span class="map-action-btn" aria-hidden="true"><span class="near-me-blue-dot"></span></span>
-          <span class="map-action-label">Courses<br>Near Me</span>
-        </button>
-	  </div>
+      <p id="gurudevTourStatus" role="status" hidden></p>
+      </div>
+
+
 
 	  
 	  <div class="credit-text">Designed by Tejas Samel for greater good</div>
@@ -3205,6 +3404,7 @@
     const coursePresentationCache = new WeakMap();
     const courseSearchTextCache = new WeakMap();
     let knownTeacherSearchNames = [];
+    let teacherSuggestionIndex = [];
     let knownCourseSearchTerms = [];
     let exactAshramProgrammeTitles = new Set();
     let selectableCourseCount = 0;
@@ -3221,6 +3421,7 @@
     let activeMapMarkers = new Set();
     let activeAshramMapMarkers = new Set();
     const regionalAshramMapMarkers = new Set();
+    const nudgedCourseClusters = new Set();
     let smallClusterExpansionPending = false;
     let ashramLayoutQueued = false;
     let ashramLayoutSettleTimer = null;
@@ -3382,6 +3583,19 @@
       return {center: [centre.lat, centre.lng], zoom};
     }
 
+    // Leaflet.stop() rounds a fractional zoom and can queue a new animated
+    // zoom which overrides the next explicit view. Preserve the current zoom
+    // while stopping motion, then restore normal search/gesture snapping.
+    function stopMapMotion(target = map) {
+      const snap = target.options.zoomSnap;
+      try {
+        target.options.zoomSnap = 0;
+        target.stop();
+      } finally {
+        target.options.zoomSnap = snap;
+      }
+    }
+
     function fitIndiaOverview() {
       const view = indiaOverviewView();
       const originalSnap = map.options.zoomSnap;
@@ -3422,10 +3636,11 @@
         if (!fittingIndiaOverview) indiaOverviewActive = false;
       });
       map.on("resize", () => {
-        if (!indiaOverviewActive || overviewResizePending) return;
+        if (document.body?.classList?.contains('gurudev-tour-active') || !indiaOverviewActive || overviewResizePending) return;
         overviewResizePending = true;
         requestAnimationFrame(() => {
           overviewResizePending = false;
+          if (document.body?.classList?.contains('gurudev-tour-active')) return;
           const input = document.getElementById("searchInput");
           const editingMobile = window.matchMedia("(max-width: 600px)").matches &&
             (document.activeElement === input || document.activeElement?.id === "courseFilterSearch");
@@ -3467,6 +3682,11 @@
 
     let activeCoursePopup = null;
 
+    function courseClusterRadius(zoom, width) {
+      const base = zoom <= 5 ? 45 : zoom <= 8 ? 28 : zoom <= 11 ? 18 : 10;
+      return Math.max(8, Math.round(base * (width >= 1000 ? 0.8 : width >= 650 ? 0.9 : 1)));
+    }
+
     function initMap() {
       // Use the production-style national framing; pan and zoom remain available.
       map = L.map("map", {
@@ -3480,10 +3700,49 @@
       fitIndiaOverview();
       bindIndiaOverviewResize();
       map.on("popupopen", event => {
-        if (/^(regular-course-popup|ashram-programme-popup)$/.test(event.popup.options.className || "")) activeCoursePopup = event.popup;
+        if (/^(regular-course-popup|ashram-programme-popup)$/.test(event.popup.options.className || "")) {
+          activeCoursePopup = event.popup;
+          const popup = event.popup;
+          if (popup.options.className === "ashram-programme-popup" && isMobileControlsViewport()) {
+            // The actual card can grow after Leaflet's first auto-pan measurement.
+            // Check once after its pan ends; never move a closed or replaced popup.
+            const fit = () => {
+              if (activeCoursePopup !== popup || !popup.isOpen()) return;
+              const card = popup.getElement()?.querySelector(".leaflet-popup-content-wrapper");
+              if (!card) return;
+              const bounds = map.getContainer().getBoundingClientRect(), r = card.getBoundingClientRect();
+              const dx = r.left < bounds.left + 8 ? r.left - bounds.left - 8 : Math.max(0, r.right - bounds.right + 8);
+              const dy = r.top < bounds.top + 8 ? r.top - bounds.top - 8 : Math.max(0, r.bottom - bounds.bottom + 8);
+              if (dx || dy) map.panBy([Math.round(dx), Math.round(dy)], {animate:false});
+            };
+            setTimeout(() => {
+              if (activeCoursePopup !== popup || !popup.isOpen()) return;
+              if (map._panAnim?._inProgress) map.once("moveend", fit);
+              else fit();
+            }, 350);
+          }
+        }
       });
       map.on("popupclose", event => {
-        if (activeCoursePopup === event.popup) activeCoursePopup = null;
+        if (activeCoursePopup === event.popup) {
+          activeCoursePopup = null;
+          // Leaflet 1.9.4 leaves its keepInView auto-pan latch set if the
+          // popup closes before the pan finishes. Reset it before reuse.
+          event.popup._autopanning = false;
+        }
+      });
+      // Outside clicks dismiss the campus panda, including taps on other markers.
+      // Main course filters deliberately update an open campus instead of dismissing it.
+      document.addEventListener("click", event => {
+        const popup = activeCoursePopup;
+        if (popup?.options.className !== "ashram-programme-popup") return;
+        if (popup.getElement()?.contains(event.target) || event.target.closest?.("#courseFilterOptions")) return;
+        map.closePopup(popup);
+      }, true);
+      document.addEventListener("keydown", event => {
+        if (event.key === "Escape" && activeCoursePopup?.options.className === "ashram-programme-popup") {
+          map.closePopup(activeCoursePopup);
+        }
       });
       // Zoom is handled by pinch/touch gestures; omit +/- buttons to keep the map clear.
 
@@ -3497,7 +3756,7 @@
 
      markerCluster = L.markerClusterGroup({
         showCoverageOnHover: false,
-        maxClusterRadius: zoom => zoom <= 5 ? 45 : zoom <= 8 ? 28 : zoom <= 11 ? 18 : 10,
+        maxClusterRadius: zoom => courseClusterRadius(zoom, map.getSize().x),
         spiderfyOnMaxZoom: true,
         zoomToBoundsOnClick: true,
         animate: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
@@ -3529,6 +3788,8 @@
       map.on("zoomend moveend", scheduleCourseLabelLayout);
       markerCluster.on("spiderfied unspiderfied animationend", scheduleCourseLabelLayout);
       map.on("zoomend moveend resize", scheduleAshramMarkerLayout);
+      map.on("zoomend", refreshAshramPresentationOnZoom);
+      markerCluster.on("spiderfied unspiderfied animationend", scheduleAshramMarkerLayout);
       map.on("zoomend resize", scheduleSettledAshramLayout);
       window.visualViewport?.addEventListener("resize", scheduleSettledAshramLayout);
       map.on("moveend zoomend", scheduleSmallClusterExpansion);
@@ -3675,15 +3936,15 @@
     // categories remain unchanged for search and marker classification.
     const COURSE_CATEGORY_ORDER = [
       "Happiness Program",
-      "Kids Programs",
       "Advance Meditation Program",
       "Sahaj Samadhi",
-      "Sanyam 1",
-      "Sanyam 2",
       "VTP",
       "DSN",
+      "Sanyam 1",
+      "Sanyam 2",
+      "Sri Sri Yoga Courses",
       "Blessings Program",
-      "Sri Sri Yoga Courses"
+      "Kids Programs"
     ];
 
     const COURSE_CATEGORY_LABELS = {
@@ -3694,6 +3955,23 @@
       "Sri Sri Yoga Courses": "Sri Sri Yoga",
       "Intuition Process": "Intuition",
       "Wellness Program": "Wellness"
+    };
+
+    // Compact filter labels and colours are presentation-only; keep search labels
+    // and the internal course classification keys unchanged.
+    const COURSE_FILTER_PILLS = {
+      "__ALL__": ["All", "#526675"],
+      "Happiness Program": ["HP", "#bc681f"],
+      "Kids Programs": ["Kids", "#c14e79"],
+      "Advance Meditation Program": ["AMP", "#8252b5"],
+      "Sahaj Samadhi": ["Sahaj", "#267aaf"],
+      "VTP": ["VTP", "#367d72"],
+      "DSN": ["DSN", "#bd4b51"],
+      "Sanyam 1": ["Sanyam 1", "#967329"],
+      "Sanyam 2": ["Sanyam 2", "#986049"],
+      "Sri Sri Yoga Courses": ["SSY", "#38834c"],
+      "Blessings Program": ["Blessings", "#9c568f"],
+      "__GURUDEV__": ["Gurudev", "#795339"]
     };
 
     // Returns display metadata only; never adds or changes properties on source records.
@@ -3980,7 +4258,7 @@
         </div>
       </div>` : "";
       const address = escapeHtml(clean(course.address) || [course.city, course.state, course.pincode].map(clean).filter(Boolean).join(", "));
-      const teachers = escapeHtml(course.teachers);
+      const teachers = escapeHtml(displayTeacherList(course.teachers));
       const phone = escapeHtml(course.phone);
 
       // All programmes at the VVKI / Kailash Ashram venue in the
@@ -4314,24 +4592,28 @@
       return matches.length===1?matches[0]:"";
     }
 
+    function literalCitySuggestionNames(value) {
+      const term=placeTextKey(value);
+      if(!term)return [];
+      const rank=city=>{const key=placeTextKey(city);return key===term?0:key.startsWith(term)?1:key.includes(term)?2:-1;};
+      const active=citySuggestionIndex.filter(item=>rank(item.city)>=0)
+        .sort((a,b)=>rank(a.city)-rank(b.city)||a.city.localeCompare(b.city)).map(item=>item.city);
+      const display=key=>coursePlaceIndex.get(key)?.city || canonicalCityName(key);
+      const exact=exactSearchCity(value);
+      if(exact)active.unshift(display(exact));
+      for(const alias of canonicalCityName(term,true)){
+        const key=exactSearchCity(alias,false);
+        if(key)active.push(display(key));
+      }
+      const seen=new Set();
+      return active.filter(name=>{const key=placeTextKey(name);if(seen.has(key))return false;seen.add(key);return true;});
+    }
+
     function locationSuggestionNames(value) {
       const term=placeTextKey(value);
       if (!term) return [];
-      const active=citySuggestionIndex.filter(item=>placeTextKey(item.city).startsWith(term))
-        .sort((a,b)=>(b.count||0)-(a.count||0) || a.city.localeCompare(b.city)).map(item=>item.city);
-      const resolved=exactSearchCity(value) || fuzzySearchCity(value,true);
+      const active=literalCitySuggestionNames(value);
       const display=key=>coursePlaceIndex.get(key)?.city || canonicalCityName(key);
-      if (resolved) {
-        const existing=active.findIndex(name=>placeTextKey(name)===resolved);
-        if (existing>=0) active.splice(existing,1);
-        active.unshift(display(resolved));
-      }
-      // Historical and alternate city spellings remain discoverable while
-      // typing, using the same canonical resolver as the actual search.
-      for(const alias of canonicalCityName(term,true)){
-        const key=exactSearchCity(alias,false);
-        if(key && !active.some(name=>placeTextKey(name)===key)) active.unshift(display(key));
-      }
       // Only supplement when current/curated locations don't already supply
       // useful suggestions; this keeps a large reference from flooding autocomplete.
       if (active.length<8 && term.length>=3) {
@@ -4341,7 +4623,8 @@
           if (active.length>=8) break;
         }
       }
-      return active.slice(0,8);
+      if (!active.length) { const fuzzy=fuzzySearchCity(value,true); if(fuzzy)active.push(display(fuzzy)); }
+      return active;
     }
 
     async function ensurePostalPlaceReference(query, smart, input) {
@@ -4401,6 +4684,20 @@
       input?.removeAttribute("aria-activedescendant");
       input?.setAttribute("aria-expanded", "true");
       menu.classList.add("open");
+      positionCitySuggestionMenu(menu);
+    }
+
+    function positionCitySuggestionMenu(menu = document.getElementById("citySuggestions")) {
+      if(!menu?.getBoundingClientRect || !menu.style || !menu.classList.contains("open")) return;
+      const anchor=document.getElementById("searchInput")?.getBoundingClientRect?.();
+      if(!anchor)return;
+      const vv=window.visualViewport,top=vv?.offsetTop??0,bottom=top+(vv?.height??window.innerHeight);
+      const above=Math.max(0,anchor.top-top-24),below=Math.max(0,bottom-anchor.bottom-24);
+      const openBelow=above<90&&below>above;
+      menu.style.boxSizing="border-box";
+      menu.style.maxHeight=Math.min(300,openBelow?below:above)+"px";
+      menu.style.top=openBelow?"calc(100% + 8px)":"auto";
+      menu.style.bottom=openBelow?"auto":"calc(100% + 10px)";
     }
 
     function chooseCitySuggestion(city, event) {
@@ -4458,26 +4755,7 @@
         if (menu.children.length) openCitySuggestions(menu);
         return;
       }
-      const consonantKey = value => value.toLocaleLowerCase().replace(/[^a-z]/g, "").replace(/[aeiou]/g, "");
-      const typedConsonants = consonantKey(term);
-      const startsWithMatches = citySuggestionIndex.filter(item =>
-        item.city.toLocaleLowerCase().startsWith(term)
-      );
-      const forgivingPrefixMatches = citySuggestionIndex.filter(item => {
-        const city = item.city.toLocaleLowerCase();
-        const cityConsonants = consonantKey(city);
-        return !city.startsWith(term) && typedConsonants.length >= 2 &&
-          cityConsonants.includes(typedConsonants);
-      });
-      const containsMatches = citySuggestionIndex.filter(item => {
-        const city = item.city.toLocaleLowerCase();
-        return !city.startsWith(term) && !forgivingPrefixMatches.includes(item) && city.includes(term);
-      });
-      // Show every genuine city matching the typed prefix. Do not hide
-      // cities such as Ahmednagar when Ahmedabad also matches "Ahmed".
-      const matches = startsWithMatches.length
-        ? startsWithMatches
-        : [...forgivingPrefixMatches, ...containsMatches];
+      const matches = locationSuggestionNames(query).map(city=>({city}));
       menu.innerHTML = "";
       activeCitySuggestion = -1;
       if (!matches.length) {
@@ -4529,22 +4807,97 @@
       }
     }
 
+    // BEGIN GENERATED TEACHER RULES
+    const VERIFIED_TEACHER_RULES = {"global":[{"canonical":"Rishi Vidhyadhar","aliases":["Rishi Vidyadhar","Rishi Vidhyadhar Ji","Rishi Vidyadhar Ji","Rishi Vidhyadharji","Rishi Vidyadharji"]},{"canonical":"Swami Kaushika","aliases":["Swami Kaushik","Swami Kaushik Ji","Swami Kaushika Ji"]},{"canonical":"Varun Upadhayay","aliases":["Varun Upadhyay"]},{"canonical":"Ambar Pokle","aliases":["Amber Pokle"]},{"canonical":"Sadhvi Shubhakari","aliases":["Sadvi Shubhakari"]},{"canonical":"Swami Prabuddhanand","aliases":["Swami Prabudhhanand"]}],"scoped":[{"canonical":"Sangeeta Jani","aliases":["Sangeet Jani"],"event_id":"5486","ashram_name":"Bangalore Ashram"}]};
+    // END GENERATED TEACHER RULES
+
+    const teacherRulePatterns = new WeakMap();
+    function applyVerifiedTeacherRules(value, rules) {
+      let text = clean(value);
+      for (const rule of rules) {
+        let pattern = teacherRulePatterns.get(rule);
+        if (!pattern) {
+          const variants = [...rule.aliases, rule.canonical].sort((a,b)=>b.length-a.length);
+          const alternatives = variants.map(alias=>alias.split(/\s+/).map(escapeRegExp).join("\\s+")).join("|");
+          pattern = new RegExp("(^|[^\\p{L}\\p{N}])(?:"+alternatives+")(?=$|[^\\p{L}\\p{N}])","giu");
+          teacherRulePatterns.set(rule, pattern);
+        }
+        text = text.replace(pattern, (_,prefix)=>prefix + rule.canonical);
+      }
+      return text;
+    }
+
+    function canonicalTeacherSpelling(value) {
+      return applyVerifiedTeacherRules(value, VERIFIED_TEACHER_RULES.global);
+    }
+
+    function teacherNameKey(value) {
+      return clean(value).normalize("NFKC").toLowerCase()
+        .replace(/[*_~•†‡]+/g," ").replace(/[,–—-]/g," ")
+        .replace(/\b(?:ji|didi|bhaiya)\b/g," ").replace(/\s+/g," ").trim();
+    }
+    const teacherSearchNormalizationCache = new Map();
     function normalizeTeacherSearchName(value) {
-      return clean(value).toLowerCase().replace(/[,–—-]/g, " ")
-        .replace(/\b(?:ji|didi|bhaiya)\b/g, " ").replace(/\s+/g, " ").trim();
+      const raw = clean(value);
+      if (teacherSearchNormalizationCache.has(raw)) return teacherSearchNormalizationCache.get(raw);
+      const name = teacherNameKey(canonicalTeacherSpelling(raw));
+      if (teacherSearchNormalizationCache.size >= 30000) teacherSearchNormalizationCache.clear();
+      teacherSearchNormalizationCache.set(raw, name);
+      return name;
+    }
+
+    function teacherDisplayName(value) {
+      const name = canonicalTeacherSpelling(value).normalize("NFKC").replace(/[*_~•†‡]+/g," ").replace(/\s+/g," ").trim();
+      return name.split(" ").map(word => {
+        // Preserve meaningful mixed case and short initials; normalize
+        // inconsistent all-caps/lowercase words in source teacher names.
+        if (word === word.toUpperCase() && /^[A-Z]{1,2}$/.test(word)) return word;
+        if (word === word.toUpperCase() || word === word.toLowerCase()) {
+          return word.toLowerCase().replace(/(^|[.'-])\p{L}/gu, letter=>letter.toUpperCase());
+        }
+        return word;
+      }).join(" ");
+    }
+
+    function displayTeacherList(value) {
+      return clean(value).split(/([,;|&]+|\s+and\s+)/i)
+        .map((part,i)=>i%2 ? (/^[,;]/.test(part.trim()) ? part.trim()+" " : " "+part.trim()+" ") : teacherDisplayName(part))
+        .join("").replace(/\s+/g," ").trim();
+    }
+
+    function rankedTeacherSuggestions(value) {
+      const term = normalizeTeacherSearchName(value);
+      if (term.length < 3) return [];
+      const rank = key => key===term ? 0 : key.split(/\s+/).includes(term) ? 1 :
+        key.startsWith(term) || key.split(/\s+/).some(word=>word.startsWith(term)) ? 2 :
+        key.includes(term) ? 3 : -1;
+      const matches = teacherSuggestionIndex.map(item=>{
+        const ranks = [item.key,...(item.aliasKeys || [])].map(rank).filter(value=>value>=0);
+        return {...item,rank:ranks.length ? Math.min(...ranks) : -1};
+      }).filter(item=>item.rank>=0);
+      // Substring matches are useful only when exact/token/prefix matches
+      // are absent. Otherwise they flood suggestions (Chi -> Prachi).
+      const literal = matches.filter(item=>item.rank<=2);
+      return (literal.length ? literal : matches)
+        .sort((a,b)=>a.rank-b.rank||a.name.localeCompare(b.name,undefined,{sensitivity:"base"}));
     }
 
     const normalizeProgrammeTitle = value => clean(value).toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
 
     function prepareSearchIndexes() {
-      const teacherNames = new Set();
+      const teacherNames = new Map();
       exactAshramProgrammeTitles = new Set(allCourses.filter(course=>course.is_ashram_programme && getCoursePresentation(course))
         .map(course=>normalizeProgrammeTitle(course.title)).filter(title=>title.split(" ").length>=4));
       allCourses.forEach(course => {
-        clean(course.teachers).split(/[,;|&]+/).map(name => clean(name)).filter(name => name.length >= 3).forEach(name => {
-          const normalized = normalizeTeacherSearchName(name);
-          if (normalized.length >= 3) teacherNames.add(normalized);
-        });
+        if (getCoursePresentation(course)) {
+          const listed = [course.teachers, course.teacher_name].flatMap(value=>clean(value).split(/[,;|&]+|\s+and\s+/i));
+          for (const name of listed) {
+            const normalized = normalizeTeacherSearchName(name);
+            if (normalized.length >= 3 && !/^(?:na|n a|none|unknown|tbd|teacher|not available|test)$/.test(normalized) && !teacherNames.has(normalized)) {
+              teacherNames.set(normalized, teacherDisplayName(name));
+            }
+          }
+        }
         const searchText = [
           course.course_id,
           course.id,
@@ -4565,7 +4918,10 @@
         ].map(clean).join(" ").toLowerCase();
         courseSearchTextCache.set(course, searchText);
       });
-      knownTeacherSearchNames = [...teacherNames].sort((a, b) => b.length - a.length);
+      const aliases = new Map(VERIFIED_TEACHER_RULES.global.map(rule=>
+        [normalizeTeacherSearchName(rule.canonical), [...new Set(rule.aliases.map(teacherNameKey))]]));
+      teacherSuggestionIndex = [...teacherNames].map(([key,name])=>({key,name,aliasKeys:aliases.get(key) || []}));
+      knownTeacherSearchNames = [...teacherNames.keys()].sort((a, b) => b.length - a.length);
 
       // Build searchable course names from the same title classifier that
       // controls map grouping. Search therefore stays aligned with the full
@@ -4892,6 +5248,13 @@
       return title.slice(0, range.index).trim() || title;
     }
 
+    function ashramFilterPresentation(category) {
+      return COURSE_FILTER_PILLS[category] || ({
+        "Special":["Special","#795339"], "Others":["Others","#526675"],
+        "Wellness Program":["Wellness","#367d72"]
+      }[category] || [category,"#526675"]);
+    }
+
     function createAshramProgrammePanel(ashramName, entries) {
       if (!entries.length) {
         return pandaHeldCard('<div class="ashram-panel ashram-panel--single"><div class="ashram-panel-heading"><h3>' +
@@ -4917,16 +5280,16 @@
         const title = escapeHtml(compactAshramCourseTitle(course));
         // Ashram programmes are full-day; show the complete date range without times.
         const titleForTeacherMatch = clean(course.title || getCourseType(course))
-          .toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu, " ").trim();
+          .toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
         const listedTeachers = clean(course.teachers)
-          .split(/[,;&]+|\\s+and\\s+/i)
-          .map(name => clean(name))
+          .split(/[,;&]+|\s+and\s+/i)
+          .map(name => teacherDisplayName(name))
           .filter(Boolean);
         // Supplemental regular-feed titles are generic (e.g. AMP 4 Days).
         // Always show their verified teacher names to distinguish same-day batches.
         const visibleTeachers = course.ashram_source === "regular_verified_kailash" ? listedTeachers : listedTeachers.filter(name => {
           const normalizedName = name.toLocaleLowerCase()
-            .replace(/[^\\p{L}\\p{N}]+/gu, " ").trim();
+            .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
           return normalizedName && !titleForTeacherMatch.includes(normalizedName);
         });
         const teachers = visibleTeachers.length
@@ -4945,20 +5308,19 @@
             '" title="' + (links.directAccommodation ? 'Open programme accommodation booking' : 'Check current accommodation options on Kailash Ashram Linktree') +
             '" target="_blank" rel="noopener noreferrer">Accommodation' + (links.directAccommodation ? '' : ' (Linktree)') + '</a>';
         }
-        const accent = getCourseMarkerColor(course);
         const dualActionClass = isKailashAshramCourse(course) ? " ashram-course-item--dual" : "";
         const family = getCoursePresentation(course)?.category || 'Other';
         const category = /\bexperiential\s+wisdom\b/i.test(clean(course.title))
           ? 'Special' : family === 'Ashram Programmes' ? 'Others' : (family === 'Intuition Process' || family === 'SSSK') ? 'Kids Programs' : family;
+        const accent = ashramFilterPresentation(category)[1];
         if (!categories.has(category)) categories.set(category, categories.size + 1);
         categoryCounts.set(category, (categoryCounts.get(category) || 0) + 1);
         const cardHtml = '<article class="ashram-course-item' + dualActionClass + '" data-ashram-category="' + categories.get(category) + '" style="--ashram-course-accent:' + escapeHtml(accent) + '">' +
           '<div class="ashram-course-info"><div class="ashram-course-text"><div class="ashram-course-title">' + title + '</div>' +
-          teachers + languages + '</div>' +
+          '</div>' +
           '<div class="ashram-course-meta ashram-course-date-range">' +
-          escapeHtml(formatAshramDateRange(course.start_date, course.end_date)) + '</div></div>' +
-          '<div class="ashram-course-footer">' + action + '</div>' +
-          (getEligibilityMarkup(course) || '<div class="ashram-course-eligibility-placeholder" aria-hidden="true"></div>') + '</article>';
+          escapeHtml(formatAshramDateRange(course.start_date, course.end_date)) + '</div>' + teachers + languages + '</div>' +
+          '<div class="ashram-course-footer">' + action + '</div></article>';
         monthCards.get(month).push(cardHtml);
       });
       const groupHtml = monthOrder.map(month => {
@@ -4968,14 +5330,24 @@
           '<div class="ashram-course-columns ashram-course-columns--' + columnCount + '">' +
           cardsForMonth.join("") + '</div></section>';
       }).join("");
-      const shortNames = {'Happiness Program':'HP','Advance Meditation Program':'AMP','Sahaj Samadhi':'Sahaj','Blessings Program':'Blessings','Intuition Process':'IP','Sri Sri Yoga Courses':'Yoga','Kids Programs':'Children','Wellness Program':'Wellness'};
-      const filterHtml = categories.size > 1 ? '<div class="ashram-local-filters" role="group" aria-label="Filter Ashram programmes"><button type="button" data-ashram-filter="0" aria-pressed="true">All (' + sorted.length + ')</button>' + [...categories].map(([name,id]) => '<button type="button" data-ashram-filter="' + id + '" aria-pressed="false">' + escapeHtml(shortNames[name] || name) + ' (' + categoryCounts.get(name) + ')</button>').join('') + '</div>' : '';
+      const order = ["__ALL__", ...COURSE_CATEGORY_ORDER, "__GURUDEV__"];
+      const rank = name => order.includes(name) ? order.indexOf(name) : order.length;
+      const localPill = (name,id,count,selected=false) => {
+        const [label,color] = ashramFilterPresentation(name);
+        return '<button type="button" style="--filter-color:' + color + '" data-ashram-filter="' + id +
+          '" aria-pressed="' + selected + '">' + escapeHtml(label) + ' (' + count + ')</button>';
+      };
+      const filterHtml = categories.size > 1 ? '<div class="ashram-local-filters" role="group" aria-label="Filter Ashram programmes">' +
+        localPill("__ALL__",0,sorted.length,true) + [...categories].sort(([a],[b])=>rank(a)-rank(b)||a.localeCompare(b))
+          .map(([name,id])=>localPill(name,id,categoryCounts.get(name))).join("") + '</div>' : '';
       return pandaHeldCard('<div class="ashram-panel' + (Array.from(monthCards.values()).reduce((n, cards) => n + cards.length, 0) === 1 ? ' ashram-panel--single' : '') + '">' +
         '<div class="ashram-panel-heading"><h3>' + escapeHtml(ashramName) + '</h3></div>' +
         filterHtml + '<div class="ashram-panel-list">' + groupHtml + '</div></div>');
     }
 
-    function getAshramMarkerIcon(ashramName, count, compact = false, nearby = false) {
+    function getAshramMarkerIcon(ashramName, count, mode = "detail", nearby = false) {
+      const overview = mode === "overview";
+      const regional = mode === "regional";
       const nearbyTag = nearby ? '<span class="nearby-map-tag">Nearby</span>' : '';
       const programmeLabel = count === 1 ? "1 course" : count + " courses";
       const fullLabel = clean(ashramName) || "Ashram";
@@ -4984,30 +5356,55 @@
         "kailash ashram": "Dharamshala Ashram",
         "farrukhabad gurukul ashram": "Farrukhabad Ashram"
       })[fullLabel.toLowerCase()] || fullLabel;
-      const label = compact
+      const label = regional
         ? ({"ved niketan rishikesh": "Ved Niketan", "sri sri university": "Sri Sri University"}[fullLabel.toLowerCase()] ||
           displayName.replace(/\bashram\b/gi, "").replace(/\s+/g, " ").trim() || displayName)
         : displayName;
+      const variant = overview ? "--overview" : regional ? "--compact" : "";
+      const title = escapeHtml(fullLabel + " · " + programmeLabel);
       return L.divIcon({
-        className: "ashram-map-marker-wrap",
-        html: '<span class="ashram-map-marker-leader" aria-hidden="true" hidden></span>' +
-          '<span class="ashram-map-marker-anchor" aria-hidden="true" hidden></span>' +
-          '<span class="ashram-map-marker-card' + (compact ? ' ashram-map-marker-card--compact' : '') +
-          '" title="' + escapeHtml(fullLabel + " · " + programmeLabel) + '">' +
+        className: "ashram-map-marker-wrap" + (variant ? " ashram-map-marker-wrap" + variant : ""),
+        html: '<span class="ashram-map-marker-card' + (variant ? ' ashram-map-marker-card' + variant : '') +
+          '" title="' + title + '" aria-label="' + title + '">' +
           '<span class="ashram-map-marker-pin" aria-hidden="true"></span>' +
-          '<span class="ashram-map-marker-bubble"><strong>' + escapeHtml(label) + '</strong>' +
-          nearbyTag + '<small>' + escapeHtml(programmeLabel) + '</small></span></span>',
+          (overview ? '' : '<span class="ashram-map-marker-bubble"><strong>' + escapeHtml(label) + '</strong>' +
+            nearbyTag + (regional ? '' : '<small aria-label="' + escapeHtml(programmeLabel) + '">' +
+            escapeHtml(programmeLabel) + '</small>') + '</span>') + '</span>',
         iconSize: [1, 1], iconAnchor: [0, 0]
       });
     }
 
-    function getOrCreateAshramMarker(key, ashramName, entries, compact = false, preserveView = false) {
+    function ashramMarkerPresentation(zoom) {
+      return zoom < 6 ? "overview" : zoom < 10 ? "regional" : "detail";
+    }
+
+    function labelAshramMarker(marker) {
+      const element = marker.getElement();
+      if (element) {
+        element.setAttribute("aria-label", marker.options.title);
+        element.title = marker.options.title;
+      }
+    }
+
+    function updateAshramMarkerPresentation(marker, mode) {
+      const entries = marker.ashramEntries;
+      const nearby = entries.length > 0 && entries.every(entry => entry.nearbyResult);
+      const key = mode + "|" + entries.length + "|" + nearby;
+      if (marker.ashramPresentationKey === key) return false;
+      marker.ashramPresentationKey = key;
+      marker.options.title = marker.ashramName + " · " + entries.length + (entries.length === 1 ? " course" : " courses");
+      marker.setIcon(getAshramMarkerIcon(marker.ashramName, entries.length, mode, nearby));
+      labelAshramMarker(marker);
+      return true;
+    }
+
+    function getOrCreateAshramMarker(key, ashramName, entries, mode = "detail", preserveView = false) {
       let marker = ashramMarkerCache.get(key);
       if (!marker) {
         const first = entries[0];
         marker = L.marker([first.lat, first.lng], {
-          icon: getAshramMarkerIcon(ashramName, entries.length, compact, entries.length > 0 && entries.every(entry => entry.nearbyResult)),
-          zIndexOffset: 300
+          icon: getAshramMarkerIcon(ashramName, entries.length, mode, entries.length > 0 && entries.every(entry => entry.nearbyResult)),
+          zIndexOffset: 800
         });
         marker.bindPopup(() => {
           configureCoursePopup(marker.getPopup());
@@ -5018,6 +5415,9 @@
           autoPanPaddingTopLeft: [18, 24],
           autoPanPaddingBottomRight: [18, 24],
           maxWidth: 720,
+          closeButton: false,
+          closeOnClick: true,
+          closeOnEscapeKey: true,
           className: "ashram-programme-popup"
         });
         marker.on("popupopen", event => {
@@ -5061,10 +5461,11 @@
           scheduleAshramMarkerLayout();
         });
         marker.ashramName = ashramName;
+        marker.on("add", () => labelAshramMarker(marker));
         ashramMarkerCache.set(key, marker);
       }
       marker.ashramEntries = entries;
-      marker.setIcon(getAshramMarkerIcon(ashramName, entries.length, compact, entries.length > 0 && entries.every(entry => entry.nearbyResult)));
+      updateAshramMarkerPresentation(marker, mode);
       // Always retain a live popup callback, including after dropdown changes
       // or a search while the popup is closed.
       const popup = marker.getPopup();
@@ -5166,10 +5567,11 @@
     }
 
     function scheduleAshramMarkerLayout() {
-      if (ashramLayoutQueued) return;
+      if (document.body?.classList?.contains('gurudev-tour-active') || ashramLayoutQueued) return;
       ashramLayoutQueued = true;
       requestAnimationFrame(() => {
         ashramLayoutQueued = false;
+        if (document.body?.classList?.contains('gurudev-tour-active')) return;
         layoutAshramMarkers();
       });
     }
@@ -5181,69 +5583,119 @@
       ashramLayoutSettleTimer = setTimeout(scheduleAshramMarkerLayout, 350);
     }
 
+    // Offset only colliding photos, by at most 42 CSS pixels. True coordinates,
+    // marker identity, popup and filters never change. Stable ordering avoids jitter.
+    function placeNearbyAshramPins(items, bounds) {
+      const offsets=[[0,0]];
+      for (const d of [12,20,28,34,42]) {
+        for (let i=0;i<16;i++) {
+          const angle=i*Math.PI/8;
+          const dx=Math.round(d*Math.cos(angle)),dy=Math.round(d*Math.sin(angle));
+          if (Math.hypot(dx,dy)<=42) offsets.push([dx,dy]);
+        }
+      }
+      offsets.sort((a,b)=>Math.hypot(...a)-Math.hypot(...b));
+      const placed=[];
+      for (const item of [...items].sort((a,b)=>a.key.localeCompare(b.key))) {
+        const rectAt=(dx,dy)=>({left:item.x+dx-14,right:item.x+dx+14,top:item.y+dy-14,bottom:item.y+dy+14});
+        const anchored=rectAt(0,0);
+        let best={dx:0,dy:0,rect:anchored},score=Infinity;
+        const overlaps=rect=>placed.reduce((n,p)=>n+Math.max(0,Math.min(rect.right+2,p.rect.right+2)-Math.max(rect.left,p.rect.left))*Math.max(0,Math.min(rect.bottom+2,p.rect.bottom+2)-Math.max(rect.top,p.rect.top)),0);
+        // Isolated pins remain fixed, even if partly outside the viewport.
+        if (placed.some(p=>ashramRectsOverlap(anchored,p.rect,2))) {
+          for (const [dx,dy] of offsets) {
+            const rect=rectAt(dx,dy);
+            const outside=ashramRectsOverlap(anchored,bounds) && (rect.left<bounds.left||rect.right>bounds.right||rect.top<bounds.top||rect.bottom>bounds.bottom);
+            const cost=overlaps(rect)*100+Math.hypot(dx,dy)+(outside?10000:0);
+            if(cost<score){score=cost;best={dx,dy,rect};}
+          }
+        }
+        placed.push({...item,...best});
+      }
+      return placed;
+    }
+
+    function ashramRectsOverlap(a,b,gap=0) {
+      return a.left < b.right+gap && a.right > b.left-gap &&
+        a.top < b.bottom+gap && a.bottom > b.top-gap;
+    }
+
+    // A course cluster is an aggregate, so a small visual-only nudge is safe.
+    // Its underlying Leaflet location and zoom/click behaviour are unchanged.
+    function courseClusterNudge(rect, pins, bounds, occupied = []) {
+      if (!pins.some(pin => ashramRectsOverlap(rect,pin,2))) return [0,0];
+      const offsets=[];
+      for (const d of [12,20,28,36]) {
+        for (const [x,y] of [[1,0],[-1,0],[0,-1],[0,1],[1,-1],[-1,-1],[1,1],[-1,1]]) {
+          if (Math.hypot(x*d,y*d)<=36) offsets.push([x*d,y*d]);
+        }
+      }
+      offsets.sort((a,b)=>Math.hypot(...a)-Math.hypot(...b));
+      for (const [dx,dy] of offsets) {
+        const moved={left:rect.left+dx,right:rect.right+dx,top:rect.top+dy,bottom:rect.bottom+dy};
+        if (moved.left<bounds.left||moved.right>bounds.right||moved.top<bounds.top||moved.bottom>bounds.bottom) continue;
+        if (![...pins,...occupied].some(other=>ashramRectsOverlap(moved,other,2))) return [dx,dy];
+      }
+      return [0,0];
+    }
+
     function layoutAshramMarkers() {
-      if (!map || (!activeAshramMapMarkers.size && !regionalAshramMapMarkers.size)) return;
+      if (!map) return;
       if (map._animatingZoom || map._panAnim?._inProgress) {
         scheduleSettledAshramLayout();
         return;
       }
-      const origin = map.getContainer().getBoundingClientRect();
-      // Pack in the current Leaflet coordinate space. A marker DOM transform
-      // may still describe the previous zoom while the new view is settling.
-      const left = Math.max(origin.left, 0);
-      const top = Math.max(origin.top, 0);
-      const right = Math.min(origin.right, document.documentElement.clientWidth || map.getSize().x);
-      const bottom = Math.min(origin.bottom, document.documentElement.clientHeight || map.getSize().y);
-      const size = {x: right - left, y: bottom - top};
-      if (size.x <= 0 || size.y <= 0) return;
-      const obstacles = [...document.querySelectorAll(".course-control-dock, .map-actions, .credit-text, .leaflet-control-attribution, #mapPandaMascot")]
-        .filter(el => !el.hidden && el.getClientRects().length && getComputedStyle(el).visibility !== "hidden")
-        .map(el => {
-          const r = el.getBoundingClientRect();
-          return {x: r.left - left, y: r.top - top, w: r.width, h: r.height};
-        }).filter(r => r.w > 0 && r.h > 0);
-      const visible = [];
-      for (const marker of new Set([...activeAshramMapMarkers, ...regionalAshramMapMarkers])) {
-        const el = marker.getElement();
-        const card = el?.querySelector(".ashram-map-marker-card");
+      const bounds=map.getContainer().getBoundingClientRect();
+      if (bounds.width<=0||bounds.height<=0) return;
+      // Restore the previous aggregate-only nudges before measuring the new view.
+      for (const el of nudgedCourseClusters) el.style.translate="";
+      nudgedCourseClusters.clear();
+      const items=[];
+      for (const marker of new Set([...activeAshramMapMarkers,...regionalAshramMapMarkers])) {
+        const el=marker.getElement(),card=el?.querySelector(".ashram-map-marker-card");
         if (!card) continue;
-        const projected = map.latLngToContainerPoint(marker.getLatLng());
-        const point = {x: projected.x + origin.left - left, y: projected.y + origin.top - top};
-        // Do not use an old DOM transform to calculate displacement: it can
-        // differ by thousands of pixels during a zoom transition.
-        const onScreen = point.x >= 0 && point.y >= 0 && point.x <= size.x && point.y <= size.y;
-        el.style.visibility = onScreen ? "" : "hidden";
-        if (!onScreen) continue;
-        card.classList.remove("ashram-map-marker-card--dense");
-        visible.push({marker, el, card, point});
+        el.style.visibility="";
+        el.removeAttribute("aria-hidden");
+        if (marker.options.keyboard!==false) el.tabIndex=0;
+        card.classList.remove("ashram-map-marker-card--dense","ashram-map-marker-card--pin-only");
+        const p=map.latLngToContainerPoint(marker.getLatLng());
+        items.push({key:marker.ashramName,marker,el,card,x:p.x+bounds.left,y:p.y+bounds.top});
       }
-      const measure = () => visible.map(({marker, card, point}) => {
-        const pin = card.querySelector(".ashram-map-marker-pin");
-        return {key: marker.ashramName, ax: point.x, ay: point.y,
-          w: card.offsetWidth + 1, h: card.offsetHeight + 1,
-          px: pin.offsetLeft + pin.offsetWidth / 2, py: pin.offsetTop + pin.offsetHeight / 2};
-      });
-      let items = measure();
-      let packed = packAshramCards(items, size.x, size.y, obstacles);
-      // On small phones, use a more compact card rather than clustering.
-      if ([...packed.values()].some(r => r.collision > 0)) {
-        visible.forEach(({card}) => card.classList.add("ashram-map-marker-card--dense"));
-        items = measure();
-        packed = packAshramCards(items, size.x, size.y, obstacles);
+      const placed=placeNearbyAshramPins(items,bounds);
+      const pinRects=placed.map(item=>item.rect);
+      for (const item of placed) {
+        item.card.style.left=(item.dx-14)+"px";
+        item.card.style.top=item.dy+"px";
       }
-      visible.forEach(({marker, el, card}, index) => {
-        const item = items[index], r = packed.get(item.key);
-        const x = r.x - item.ax, y = r.y - item.ay;
-        card.style.left = x + "px";
-        card.style.top = y + "px";
-        const dx = x + item.px, dy = y + item.py;
-        const length = Math.hypot(dx, dy);
-        const leader = el.querySelector(".ashram-map-marker-leader");
-        const anchor = el.querySelector(".ashram-map-marker-anchor");
-        anchor.hidden = leader.hidden = length < 5;
-        leader.style.width = length + "px";
-        leader.style.transform = `rotate(${Math.atan2(dy, dx)}rad)`;
-      });
+      const inView=r=>r.width>0&&r.height>0&&ashramRectsOverlap(r,bounds);
+      const controls=[...document.querySelectorAll(".course-control-dock,#mapPandaMascot,.leaflet-control-attribution")]
+        .filter(el=>!el.hidden&&getComputedStyle(el).visibility!=="hidden").map(el=>el.getBoundingClientRect()).filter(inView);
+      const regularClusters=[...map.getContainer().querySelectorAll(".marker-cluster")];
+      const rectangles=regularClusters.map(el=>({el,rect:el.getBoundingClientRect()})).filter(v=>inView(v.rect));
+      const regularRects=rectangles.map(v=>v.rect);
+      for (let i=0;i<rectangles.length;i++) {
+        const {el,rect}=rectangles[i];
+        const [dx,dy]=courseClusterNudge(rect,pinRects,bounds,[...controls,...regularRects.filter((_,j)=>i!==j)]);
+        if (dx||dy) {
+          el.style.translate=dx+"px "+dy+"px";
+          nudgedCourseClusters.add(el);
+          regularRects[i]={left:rect.left+dx,right:rect.right+dx,top:rect.top+dy,bottom:rect.bottom+dy};
+        }
+      }
+      const otherRegular=[...map.getContainer().querySelectorAll(".course-marker-dot,.date-label-tooltip")]
+        .filter(el=>getComputedStyle(el).visibility!=="hidden").map(el=>el.getBoundingClientRect()).filter(inView);
+      // A label must yield to another campus, ordinary markers or the controls.
+      // Only the text is hidden; photos remain independently tappable.
+      const labels=[];
+      for (const item of placed) {
+        if (!item.card.querySelector(".ashram-map-marker-bubble")) continue;
+        const rect=item.card.getBoundingClientRect();
+        const otherPins=pinRects.filter(r=>r!==item.rect);
+        if (rect.left<bounds.left||rect.right>bounds.right||rect.top<bounds.top||rect.bottom>bounds.bottom||
+            [...otherPins,...controls,...regularRects,...otherRegular,...labels].some(r=>ashramRectsOverlap(rect,r,2))) {
+          item.card.classList.add("ashram-map-marker-card--pin-only");
+        } else labels.push(rect);
+      }
     }
 
     function buildMarkerCache() {
@@ -5334,10 +5786,11 @@
     let labelLayoutQueued = false;
 
     function scheduleCourseLabelLayout() {
-      if (labelLayoutQueued) return;
+      if (document.body?.classList?.contains('gurudev-tour-active') || labelLayoutQueued) return;
       labelLayoutQueued = true;
       requestAnimationFrame(() => {
         labelLayoutQueued = false;
+        if (document.body?.classList?.contains('gurudev-tour-active')) return;
         layoutCourseLabels();
         layoutUserLocationMarker();
       });
@@ -5351,23 +5804,27 @@
     }
 
     function tryExpandSmallCourseCluster() {
-      if (!smallClusterExpansionPending || !map || !markerCluster ||
+      if (document.body?.classList?.contains('gurudev-tour-active') || !smallClusterExpansionPending || !map || !markerCluster ||
           markerCluster._inZoomAnimation || markerCluster._spiderfied || activeCoursePopup) return false;
       if (activeMapMarkers.size < 2 || activeMapMarkers.size > 5) return false;
-      const parent = [...activeMapMarkers].map(marker => markerCluster.getVisibleParent(marker))
-        .find(cluster => cluster?.getChildCount?.() >= 2 && cluster.getChildCount() <= 5);
-      if (!parent || !parent.getElement()) return false;
-      const p = map.latLngToContainerPoint(parent.getLatLng());
-      const size = map.getSize(), room = 80;
-      if (p.x < room || p.y < room || p.x > size.x - room || p.y > size.y - room) return false;
+      const parents = [...new Set([...activeMapMarkers].map(marker => markerCluster.getVisibleParent(marker)))]
+        .filter(cluster => cluster?.getChildCount?.() >= 2 && cluster.getChildCount() <= 5 && cluster.getElement())
+        .sort((a,b)=>b.getChildCount()-a.getChildCount());
+      const size = map.getSize();
       const bounds = map.getContainer().getBoundingClientRect();
-      const x = bounds.left + p.x, y = bounds.top + p.y;
       const obstacles = document.querySelectorAll(".course-control-dock, .map-actions, #mapPandaMascot");
-      if ([...obstacles].some(el => {
-        if (!el.getClientRects().length || getComputedStyle(el).visibility === "hidden") return false;
-        const r = el.getBoundingClientRect();
-        return x + room > r.left && x - room < r.right && y + room > r.top && y - room < r.bottom;
-      })) return false;
+      const parent = parents.find(cluster => {
+        const room = 60 + 5 * cluster.getChildCount();
+        const p = map.latLngToContainerPoint(cluster.getLatLng());
+        if (p.x < room || p.y < room || p.x > size.x-room || p.y > size.y-room) return false;
+        const x = bounds.left + p.x, y = bounds.top + p.y;
+        return ![...obstacles].some(el => {
+          if (!el.getClientRects().length || getComputedStyle(el).visibility === "hidden") return false;
+          const r = el.getBoundingClientRect();
+          return x + room > r.left && x - room < r.right && y + room > r.top && y - room < r.bottom;
+        });
+      });
+      if (!parent) return false;
       smallClusterExpansionPending = false;
       parent.spiderfy();
       return true;
@@ -5636,10 +6093,10 @@
     }
     // Cached data may outlive a failed or delayed refresh. Always exclude
     // past/invalid dates using the Indian calendar day, including offline.
-    function currentIndiaCalendarDay() {
+    function currentIndiaCalendarDay(now = new Date()) {
       const parts = new Intl.DateTimeFormat("en-GB", {
         timeZone: "Asia/Kolkata", year: "numeric", month: "numeric", day: "numeric"
-      }).formatToParts(new Date());
+      }).formatToParts(now);
       const part = type => Number(parts.find(item => item.type === type).value);
       return new Date(part("year"), part("month") - 1, part("day"));
     }
@@ -5648,30 +6105,48 @@
       return !!start && !!end && start <= end && end >= today;
     }
 
-    function getPresetDateRange(preset) {
-      const from = new Date(); from.setHours(0,0,0,0);
-      const endWeek = new Date(from); endWeek.setDate(from.getDate() + (7 - (from.getDay() || 7)));
-      if (preset === "today") return { from, to: from };
+    function getPresetDateRange(preset, today = currentIndiaCalendarDay()) {
+      const from = new Date(today); from.setHours(0, 0, 0, 0);
+      const endWeek = new Date(from); endWeek.setDate(from.getDate() + (6 - from.getDay()));
       if (preset === "week") return { from, to: endWeek };
-      if (preset === "next-week") { const start=new Date(endWeek); start.setDate(start.getDate()+1); const to=new Date(start); to.setDate(to.getDate()+6); return {from:start,to}; }
-      if (preset === "month") return { from, to:new Date(from.getFullYear(),from.getMonth()+1,0) };
-      if (preset === "next-3-months") return { from, to:new Date(from.getFullYear(),from.getMonth()+3,from.getDate()) };
+      if (preset === "next-week") {
+        const start = new Date(endWeek); start.setDate(start.getDate() + 1);
+        const to = new Date(start); to.setDate(start.getDate() + 6);
+        return { from: start, to };
+      }
       return null;
     }
     function dateFilterMatches(course) {
       if (!activeDateFilter) return true;
-      const start=parseCourseDate(course.start_date), end=parseCourseDate(course.end_date)||start;
-      return !!start && !!end && start <= activeDateFilter.to && end >= activeDateFilter.from;
+      const start = parseCourseDate(course.start_date);
+      return !!start && start >= activeDateFilter.from && start <= activeDateFilter.to;
+    }
+    function dateFilterKey() {
+      return activeDateFilter ? activeDateFilter.preset + ":" + activeDateFilter.from.getTime() + ":" + (activeDateFilter.to?.getTime() ?? "") : "all-dates";
     }
     function updateDateFilterLabel() {
-      const trigger=document.getElementById("dateFilterTrigger"); if(!trigger)return;
-      trigger.textContent=activeDateFilter ? activeDateFilter.label : "Choose Date";
-      document.querySelectorAll("[data-date-preset]").forEach(button=>button.classList.toggle("active",!!activeDateFilter && button.dataset.datePreset===activeDateFilter.preset));
+      const selected = activeDateFilter?.preset ?? "anytime";
+      document.querySelectorAll("#dateFilterCard [data-date-preset]").forEach(button => {
+        button.setAttribute("aria-pressed", String(button.dataset.datePreset === selected));
+      });
     }
     function applyDatePreset(preset) {
-      const range=getPresetDateRange(preset);
-      activeDateFilter=range ? {...range,preset,label:({today:"Today",week:"This week","next-week":"Next week",month:"This month","next-3-months":"Next 3 months"})[preset]} : null;
-      updateDateFilterLabel(); renderMarkers();
+      if (preset === "anytime" || activeDateFilter?.preset === preset) {
+        if (!activeDateFilter) return;
+        activeDateFilter = null;
+      } else {
+        const range = getPresetDateRange(preset);
+        if (!range) return;
+        activeDateFilter = { ...range, preset };
+      }
+      updateDateFilterLabel();
+      renderMarkers({ viewportOnly: true });
+    }
+    function refreshRelativeDateRange() {
+      if (activeDateFilter) {
+        const range = getPresetDateRange(activeDateFilter.preset);
+        activeDateFilter = range ? { ...range, preset: activeDateFilter.preset } : null;
+      }
     }
 
     function parseSearchDate(value) {
@@ -5925,7 +6400,7 @@
           rawQuery = commaParts.join(" or ");
         }
       }
-      const raw = clean(rawQuery).toLowerCase().replace(/[,–—-]/g, " ").replace(/\b(?:ji|didi)\b/g, " ").split(/\s+/).filter(Boolean).join(" ");
+      const raw = canonicalTeacherSpelling(rawQuery).toLowerCase().replace(/[,–—-]/g, " ").replace(/\b(?:ji|didi)\b/g, " ").split(/\s+/).filter(Boolean).join(" ");
       if (!raw) return null;
       // Common umbrella phrases mean all campuses, not a city or teacher.
       const isAshramSearch = /\bashram(?:am)?s?\b/i.test(raw);
@@ -5956,26 +6431,35 @@
       }
       if (!isAshramSearch && !reservedAliases.test(raw) && !explicitTeacher &&
           !knownCourseSearchTerms.some(item=>item.term===raw) && !/\b(?:today|tomorrow|week|upcoming|near me|district|state)\b/.test(raw)) {
-        const reference=exactSearchCity(raw);
-        if(reference) return {location:reference,locations:[reference]};
+        // Multiple literal city prefixes are a genuine ambiguous place
+        // query, not fuzzy city matching (Ahmed -> Ahmedabad/Ahmednagar).
+        // Explicit teacher names and Teacher <surname> still work.
         if (/^\p{L}{4,}$/u.test(raw)) {
           const locations = prefixSearchCities(raw).filter(city => city.startsWith(raw));
           if (locations.length > 1) return {location:locations.join(" or "), locations, ambiguousCityPrefix:true};
         }
+        if (/^\p{L}{3,}$/u.test(raw)) {
+          const teachers = rankedTeacherSuggestions(raw).filter(item=>item.rank===1).map(item=>item.key);
+          if (teachers.length) return {teacher:teachers[0],teacherAll:teachers,teacherAny:true,locations:[],location:""};
+        }
+        const reference=exactSearchCity(raw);
+        if(reference) return {location:reference,locations:[reference]};
       }
       // A distinctive, exact published Ashram title is not a guessed city.
       // Preserve general category/label aliases and explicit teacher intent.
-      const exactTitle = normalizeProgrammeTitle(rawQuery);
+      const exactTitle = normalizeProgrammeTitle(canonicalTeacherSpelling(rawQuery));
       const teacherQualifier = raw.match(/\b(?:with|by)\s+(.+)$/)?.[1] || "";
       const teacherCoursePrefix = raw.split(/\b(?:with|by)\s+/)[0].trim();
       const isStructuredTeacherQuery = !!teacherQualifier &&
-        (knownCourseSearchTerms.some(item=>item.term===teacherCoursePrefix) || /^(?:amp|hp|ip|dsn|vtp|ssy|uy|my|sahaj)$/.test(teacherCoursePrefix)) &&
+        (knownCourseSearchTerms.some(item=>item.term===teacherCoursePrefix) ||
+         COURSE_CATEGORY_ORDER.some(category=>category.toLowerCase()===teacherCoursePrefix) ||
+         /^(?:amp|hp|ip|dsn|vtp|ssy|uy|my|sahaj)$/.test(teacherCoursePrefix)) &&
         (knownTeacherSearchNames.includes(normalizeTeacherSearchName(teacherQualifier)) ||
          /^(?:bawa|bava|bawa dinesh|bava dinesh|kashi bhaiya|yogi umesh)$/.test(teacherQualifier));
       if (!isStructuredTeacherQuery && exactAshramProgrammeTitles.has(exactTitle) && !knownCourseSearchTerms.some(item=>item.term===exactTitle)) {
         return {exactProgrammeTitle:exactTitle,locations:[],location:""};
       }
-      const titleQueryWords = normalizeProgrammeTitle(rawQuery).split(" ")
+      const titleQueryWords = normalizeProgrammeTitle(canonicalTeacherSpelling(rawQuery)).split(" ")
         .filter(word => word.length >= 4 && !["course","courses","program","programs","programme","programmes","with","from","near","starting"].includes(word));
       // Partial title matching is only a fallback for distinctive title words.
       // Never let it override a location, course alias or explicit teacher query.
@@ -6150,18 +6634,15 @@
       }
 
       // Parse week ranges before individual weekdays. "Next week" is the
-      // next Monday through Sunday in the visitor's local calendar.
+      // next Sunday through Saturday in the calendar.
       const nextWeekMatch = remaining.match(/\bnext\s+week\b/i);
       const thisWeekMatch = remaining.match(/\bthis\s+week\b/i);
       if (!dateRange && nextWeekMatch) {
-        const daysUntilMonday = (8 - today.getDay()) % 7 || 7;
-        const monday = addDays(today, daysUntilMonday);
-        dateRange = { from: monday, to: addDays(monday, 6) };
+        const sunday = addDays(today, 7 - today.getDay());
+        dateRange = { from: sunday, to: addDays(sunday, 6) };
         remaining = remaining.replace(nextWeekMatch[0], " ");
       } else if (!dateRange && thisWeekMatch) {
-        const daysSinceMonday = (today.getDay() + 6) % 7;
-        const monday = addDays(today, -daysSinceMonday);
-        dateRange = { from: today, to: addDays(monday, 6) };
+        dateRange = { from: today, to: addDays(today, 6 - today.getDay()) };
         remaining = remaining.replace(thisWeekMatch[0], " ");
       }
 
@@ -6240,13 +6721,13 @@
       const teacherAliases = [
         { query: "bawa dinesh", teachers: ["khurshed batliwala", "dinesh ghodke"], any: true },
         { query: "bava dinesh", teachers: ["khurshed batliwala", "dinesh ghodke"], any: true },
-        { query: "dinesh kashikar", teachers: ["swami kaushik"] },
+        { query: "dinesh kashikar", teachers: ["swami kaushika"] },
         { query: "shailesh radadia", teachers: ["shailesh radadiya"] },
         { query: "shailesh radhadia", teachers: ["shailesh radadiya"] },
         { query: "yogi umesh", teachers: ["umesh pradhan"] },
         { query: "umesh pradhan", teachers: ["umesh pradhan"] },
-        { query: "kashi bhaiya", teachers: ["swami kaushik"] },
-        { query: "kashi", teachers: ["swami kaushik"] },
+        { query: "kashi bhaiya", teachers: ["swami kaushika"] },
+        { query: "kashi", teachers: ["swami kaushika"] },
         { query: "bawa", teachers: ["khurshed batliwala"] }
       ];
       const locationOnlyText = remaining.replace(/\b(?:in|at|near|around|within|on|upcoming|future|me)\b/gi," ").replace(/\s+/g," ").trim();
@@ -6324,13 +6805,11 @@
               canonicalCityName(item.city).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim() === singleRemainingWord
             )
           );
-          const partialSingleWordTeachers = !partialNameMatch && remainingWords.length === 1 && !isKnownPlaceWord
-            ? knownTeacherSearchNames.filter(name =>
-                name.split(/\s+/).some(nameWord =>
-                  remainingWords[0].length >= 3 && nameWord.startsWith(remainingWords[0])
-                )
-              )
-            : [];
+          const singleWordSuggestions = !partialNameMatch && remainingWords.length === 1 && !isKnownPlaceWord
+            ? rankedTeacherSuggestions(singleRemainingWord) : [];
+          const exactSingleWordTeachers = singleWordSuggestions.filter(item=>item.rank<=1);
+          const partialSingleWordTeachers = (exactSingleWordTeachers.length ? exactSingleWordTeachers :
+            singleWordSuggestions.filter(item=>item.rank===2)).map(item=>item.key);
           if (partialSingleWordTeachers.length) {
             // A single surname/token (e.g. "rajendran") is a broad teacher
             // search: include every canonical teacher whose name contains
@@ -6705,10 +7184,11 @@
             (brandedBawa ? " khurshed batliwala" : "") +
             (brandedDinesh ? " dinesh ghodke" : "") +
             (names.includes("yogi umesh") || /\byogi umesh\b/.test(title) ? " umesh pradhan" : "") +
-            (names.includes("dinesh kashikar") || names.includes("kashi bhaiya") ? " swami kaushik" : "");
+            (names.includes("dinesh kashikar") || names.includes("kashi bhaiya") ? " swami kaushika" : "");
+          const matchesName = name => teacherSearchText.includes(name) && new RegExp("(^|[^\\p{L}\\p{N}])" + escapeRegExp(name) + "([^\\p{L}\\p{N}]|$)", "u").test(teacherSearchText);
           const teacherMatched = smartSearch.teacherAny
-            ? smartSearch.teacherAll.some(name => teacherSearchText.includes(name))
-            : smartSearch.teacherAll.every(name => teacherSearchText.includes(name));
+            ? smartSearch.teacherAll.some(matchesName)
+            : smartSearch.teacherAll.every(matchesName);
           if (!teacherMatched) return false;
         } else if (smartSearch.teacher &&
           ![course.teachers, course.teacher_name, course.title, course.course_name]
@@ -6749,11 +7229,12 @@
 
     // Check alternatives against the current course records, using the same
     // parser and exact matcher as the main search. No speculative options.
-    function getAlternativeCourseEntries(query) {
+    function getAlternativeCourseEntries(query, ashramOnly = false) {
       const term = clean(query).toLowerCase();
       const smart = parseSmartCourseSearch(query);
       return courseMarkerEntries.filter(entry => {
         const course = entry.course;
+        if (ashramOnly && !course.is_ashram_programme) return false;
         const presentation = getCoursePresentation(course);
         if (!presentation) return false;
         if (smart?.isAshramSearch || smart?.ashramCampus || smart?.ashramState) {
@@ -6772,7 +7253,7 @@
       });
     }
 
-    function renderEmptySearchAlternatives(shown, rawSearch, smart, baseCandidates = [], usedNearbyFallback = false) {
+    function renderEmptySearchAlternatives(shown, rawSearch, smart, baseCandidates = [], usedNearbyFallback = false, ashramOnly = false) {
       const panel = document.getElementById("emptyResults");
       const title = document.getElementById("emptyResultsTitle");
       const options = document.getElementById("emptyResultsOptions");
@@ -6789,7 +7270,7 @@
       const knownCity = !!cityName && (!!getSearchCityCentre(location) ||
         citySuggestionIndex.some(item => item.city.toLowerCase() === cityName.toLowerCase()));
       const campus = clean(smart?.ashramCampus);
-      const ashramScope = !!(smart?.isAshramSearch || campus || smart?.ashramState);
+      const ashramScope = ashramOnly || !!(smart?.isAshramSearch || campus || smart?.ashramState);
       const courseType = smart?.courseLabel || smart?.subtype ||
         (smart?.category === "Sri Sri Yoga Courses" ? "Sri Sri Yoga" : smart?.category) ||
         (smart?.sanyamOnly ? ("Sanyam " + (smart.sanyamLevel || "")).trim() : "");
@@ -6806,7 +7287,7 @@
       const added = new Set();
       const memo = new Map();
       const matches = query => {
-        if (!memo.has(query)) memo.set(query, getAlternativeCourseEntries(query));
+        if (!memo.has(query)) memo.set(query, getAlternativeCourseEntries(query, ashramOnly).filter(entry => dateFilterMatches(entry.course)));
         return memo.get(query);
       };
       const add = (label, query, detail = "", check = true) => {
@@ -6836,7 +7317,7 @@
           document.getElementById("searchInput").blur();
           map.closePopup();
           lastRenderedSearchTerm = null;
-          resetFilters(query);
+          resetFilters(query, { preserveDate: true });
         });
         options.appendChild(button);
         return true;
@@ -6866,7 +7347,7 @@
         }
         for (const [city] of [...ranked].sort((a,b) => a[1] - b[1])) {
           const query = effectiveType + " in " + city;
-          const count = matches(query).filter(entry => dateFilterMatches(entry.course)).length;
+          const count = matches(query).length;
           if (count && add(city, query, count + (count === 1 ? " programme" : " programmes"), false)) nearbyCount++;
           if (nearbyCount >= 3) break;
         }
@@ -6901,12 +7382,25 @@
     function focusSingleLocationResult(smart, points, courseTypeChanged=false) {
       if (courseTypeChanged || smart?.teacher || smart?.isNearMe || smart?.isAshramSearch ||
           smart?.locations?.length!==1 || points.length!==1) return false;
-      map.stop();
+      stopMapMotion();
       map.setView(points[0],13,{animate:false});
       return true;
     }
 
-    function renderMarkers({ courseTypeChanged = false } = {}) {
+    // Zoom changes presentation only; neither source is excluded by zoom.
+    function refreshAshramPresentationOnZoom() {
+      if (document.body?.classList?.contains('gurudev-tour-active')) return;
+      const mode = ashramMarkerPresentation(map.getZoom());
+      let changed = false;
+      for (const marker of activeAshramMapMarkers) {
+        if (updateAshramMarkerPresentation(marker, mode)) changed = true;
+      }
+      if (changed) scheduleAshramMarkerLayout();
+    }
+
+    function renderMarkers({ courseTypeChanged = false, viewportOnly = false } = {}) {
+      if (document.body?.classList?.contains('gurudev-tour-active')) return;
+      refreshRelativeDateRange();
       const searchInput = document.getElementById("searchInput");
       const clearBtn = document.getElementById("clearSearchBtn");
       const rawSearch = clean(searchInput.dataset.resolvedCity || searchInput.value);
@@ -6914,20 +7408,14 @@
       const smartSearch = parseSmartCourseSearch(rawSearch);
       // One search path for typing, suggestion selection and voice queries.
       // Reference lookup is asynchronous; never delay the current course map.
-      if (rawSearch) void ensurePostalPlaceReference(rawSearch,smartSearch,searchInput);
+      if (rawSearch && !viewportOnly) void ensurePostalPlaceReference(rawSearch,smartSearch,searchInput);
       const ashramOnly = !!smartSearch?.isAshramSearch &&
         !smartSearch.ashramCampus && !smartSearch.ashramState && !smartSearch.state &&
         !smartSearch.pincode && !smartSearch.isNearMe &&
         !smartSearch.location && !smartSearch.locations?.length;
-      const ashramShortcut = document.getElementById("ashramCoursesBtn");
-      if (ashramShortcut) {
-        ashramShortcut.dataset.active = String(ashramOnly);
-        ashramShortcut.setAttribute("aria-checked", String(ashramOnly));
-        ashramShortcut.title = ashramOnly ? "Return to all courses" : "Show only Ashram courses";
-      }
       updateNearbyLocation(smartSearch?.isNearMe);
       const selectedCategoriesKey = [...selectedCourseCategories].sort().join("||");
-      const filterKey = (activeDateFilter ? activeDateFilter.preset + ":" + activeDateFilter.from.getTime() + ":" + activeDateFilter.to.getTime() : "all-dates") + "|" + searchTerm + "|" + (smartSearch ? [smartSearch.registrationUrl, smartSearch.category, smartSearch.subtype, smartSearch.courseLabel, smartSearch.vacationOnly, smartSearch.isAshramSearch, smartSearch.ashramCampus, smartSearch.ashramState, smartSearch.pincode, smartSearch.sanyamOnly, smartSearch.sanyamLevel, (smartSearch.locations || [smartSearch.location]).join(" OR "), smartSearch.teacher, (smartSearch.teacherAll || []).join("+"), smartSearch.durationDays, smartSearch.language, smartSearch.state, smartSearch.district, smartSearch.dateRange ? smartSearch.dateRange.from.getTime() + ":" + smartSearch.dateRange.to.getTime() : ""].join("@") : "") + "|" + selectedCategoriesKey;
+      const filterKey = dateFilterKey() + "|" + searchTerm + "|" + (smartSearch ? [smartSearch.registrationUrl, smartSearch.category, smartSearch.subtype, smartSearch.courseLabel, smartSearch.vacationOnly, smartSearch.isAshramSearch, smartSearch.ashramCampus, smartSearch.ashramState, smartSearch.pincode, smartSearch.sanyamOnly, smartSearch.sanyamLevel, (smartSearch.locations || [smartSearch.location]).join(" OR "), smartSearch.teacher, (smartSearch.teacherAll || []).join("+"), smartSearch.durationDays, smartSearch.language, smartSearch.state, smartSearch.district, smartSearch.dateRange ? smartSearch.dateRange.from.getTime() + ":" + smartSearch.dateRange.to.getTime() : ""].join("@") : "") + "|" + selectedCategoriesKey;
 
       if (searchTerm.length >= 3 && searchTerm !== lastTrackedSearch) {
         clearTimeout(searchTrackTimer);
@@ -6938,7 +7426,7 @@
       }
 
       clearBtn.classList.toggle("show", !!searchTerm);
-      if (filterKey === lastRenderedSearchTerm) return;
+      if (filterKey === lastRenderedSearchTerm) { refreshAshramPresentationOnZoom(); return; }
       lastRenderedSearchTerm = filterKey;
 
       let shown = 0;
@@ -6958,6 +7446,7 @@
       const matchesSelectedTypes = course => matchesCourseTypeSelection(course, smartSearch, allCourseTypesSelected);
 
       const baseCandidates = courseMarkerEntries.filter(entry => {
+        // Both sources use the same category, date and search filters at every zoom.
         // Campus/state identity narrows the location, but course-type,
         // teacher and date filters must still apply.
         if (smartSearch?.ashramState) {
@@ -7098,9 +7587,11 @@
       if (markersToRemove.length) markerCluster.removeLayers(markersToRemove);
       if (markersToAdd.length) markerCluster.addLayers(markersToAdd);
       activeMapMarkers = nextMarkerSet;
-      smallClusterExpansionPending = (!!searchTerm || !allCourseTypesSelected) &&
-        visibleMarkers.length >= 2 && resultEntries.length <= 5;
-      scheduleSmallClusterExpansion();
+      if (!viewportOnly) {
+        smallClusterExpansionPending = (!!searchTerm || !allCourseTypesSelected) &&
+          visibleMarkers.length >= 2 && resultEntries.length <= 5;
+        scheduleSmallClusterExpansion();
+      }
 
       const openAshram = courseTypeChanged
         ? [...ashramMarkerCache].find(([, marker]) => marker.isPopupOpen())
@@ -7110,20 +7601,12 @@
         ashramGroups.set(key, { name: marker.ashramName, entries: [] });
       }
       const nextAshramMarkers = new Set();
-      // Use compact campus labels for any nationwide multi-campus search,
-      // including course/teacher searches such as Sanyam, not just "Ashram".
-      // Retain full names for city, state, campus, pincode or nearby searches.
-      const compactAshramLabels = (!!smartSearch || !allCourseTypesSelected) &&
-        !smartSearch?.ashramCampus && !smartSearch?.ashramState && !smartSearch?.state &&
-        !smartSearch?.pincode && !smartSearch?.isNearMe && !searchLocations.length &&
-        ashramGroups.size > 1;
-      // Campuses are always individual markers; regular-course clustering is unchanged.
-      if (searchTerm || !allCourseTypesSelected) {
-        ashramGroups.forEach((group, key) => {
-          const marker = getOrCreateAshramMarker(key, group.name, group.entries, compactAshramLabels, key === openAshram?.[0]);
-          nextAshramMarkers.add(marker);
-        });
-      }
+      // One marker per matching campus; keep regular course clustering unchanged.
+      const ashramMode = ashramMarkerPresentation(map.getZoom());
+      ashramGroups.forEach((group, key) => {
+        const marker = getOrCreateAshramMarker(key, group.name, group.entries, ashramMode, key === openAshram?.[0]);
+        nextAshramMarkers.add(marker);
+      });
       activeAshramMapMarkers.forEach(marker => { if (!nextAshramMarkers.has(marker)) map.removeLayer(marker); });
       nextAshramMarkers.forEach(marker => { if (!activeAshramMapMarkers.has(marker)) map.addLayer(marker); });
       activeAshramMapMarkers = nextAshramMarkers;
@@ -7139,11 +7622,10 @@
       }
       renderEmptySearchAlternatives(shown, rawSearch, smartSearch, baseCandidates, usedNearbyFallback);
       // Nearby filter changes must leave expanded clusters and open popups alone.
-      if (smartSearch?.isNearMe || smartSearch?.ambiguousCityPrefix || openAshram) return;
+      if (viewportOnly || smartSearch?.isNearMe || smartSearch?.ambiguousCityPrefix || openAshram) return;
       if (ashramOnly && visibleLatLngs.length > 1) {
-        // Fit the actual campus anchors, including eastern India. The card
-        // layout reserves space for the dock without altering campus coordinates.
-        map.stop();
+        // Fit actual campus anchors, including eastern India.
+        stopMapMotion();
         fitAshramOverview();
       } else if ((smartSearch?.ashramCampus || smartSearch?.exactProgrammeTitle || smartSearch?.registrationUrl) && visibleLatLngs.length === 1) {
         // Focus the matching campus marker; leave its popup closed so the
@@ -7152,7 +7634,7 @@
       } else if (focusSingleLocationResult(smartSearch,visibleLatLngs,courseTypeChanged)) {
         // The actual chosen result may be nearby rather than an exact city match.
       } else if ((searchTerm || smartSearch) && visibleLatLngs.length > 1) {
-        map.stop();
+        stopMapMotion();
         const mobileSearch = isMobileControlsViewport();
         map.fitBounds(L.latLngBounds(visibleLatLngs), {
           paddingTopLeft: mobileSearch ? [48, 48] : [Math.max(60, Math.round(map.getSize().x * 0.14)), 90],
@@ -7166,114 +7648,97 @@
     function syncCourseFilterCheckboxes(categories) {
       const optionsContainer = document.getElementById("courseFilterOptions");
       if (!optionsContainer) return;
+      if (document.body?.classList?.contains('gurudev-tour-active')) {
+        const tour = document.getElementById("gurudevFilterOption");
+        if (tour) tour.checked = true;
+        return;
+      }
+      const isAll = categories.length > 0 && categories.every(category => selectedCourseCategories.has(category));
       optionsContainer.querySelectorAll("input[data-course-category]").forEach(input => {
-        input.checked = selectedCourseCategories.has(input.value);
+        input.checked = !isAll && selectedCourseCategories.has(input.value);
       });
       const allBox = optionsContainer.querySelector("input[value='__ALL__']");
-      if (allBox) allBox.checked = categories.length > 0 && categories.every(category => selectedCourseCategories.has(category));
+      if (allBox) allBox.checked = isAll;
     }
 
     function updateCourseFilterLabel() {
-      const trigger = document.getElementById("courseFilterTrigger");
-      const label = trigger?.querySelector(".course-filter-trigger-label");
-      if (label) label.textContent = "Filter";
-      const categories = COURSE_CATEGORY_ORDER.filter(category =>
-        allCourses.some(course => dropdownCourseCategory(course) === category)
-      );
+      const categories = [...document.querySelectorAll("#courseFilterOptions input[data-course-category]")]
+        .map(input => input.value);
       syncCourseFilterCheckboxes(categories);
     }
 
     function populateCourseFilter() {
       const optionsContainer = document.getElementById("courseFilterOptions");
       if (!optionsContainer) return;
-      const availableCategories = new Set();
-      allCourses.forEach(course => {
-        const presentation = getCoursePresentation(course);
-        if (presentation) availableCategories.add(dropdownCourseCategory(course));
-      });
-      const categories = COURSE_CATEGORY_ORDER.filter(category => availableCategories.has(category));
+      const categories = COURSE_CATEGORY_ORDER;
       if (selectedCourseCategories.size === 0) selectedCourseCategories = new Set(categories);
       optionsContainer.innerHTML = "";
 
       const addOption = (category, index, isAll = false) => {
         const label = document.createElement("label");
         label.className = "course-filter-option";
-        const checkbox = document.createElement("input");
-        checkbox.type = "checkbox";
-        checkbox.value = isAll ? "__ALL__" : category;
-        checkbox.id = "courseFilterOption" + index;
-        if (!isAll) checkbox.dataset.courseCategory = "true";
-        const representativeCourse = isAll ? null : allCourses.find(course => {
-          const presentation = getCoursePresentation(course);
-          return presentation && dropdownCourseCategory(course) === category;
-        });
-        const categoryColor = isAll ? "#1671b8" : getCourseMarkerColor(representativeCourse);
-        checkbox.style.accentColor = categoryColor;
-        checkbox.addEventListener("change", () => {
-          if (isAll) {
-            // All is a master switch: checked means every category is included.
-            selectedCourseCategories = checkbox.checked ? new Set(categories) : new Set();
-          } else {
-            const allWereSelected = categories.length > 0 &&
-              categories.every(item => selectedCourseCategories.has(item));
-            if (allWereSelected) {
-              // First category click from the All state starts a focused selection.
-              selectedCourseCategories = new Set([category]);
-            } else if (checkbox.checked) {
-              // From a focused selection, additional categories can be added.
-              selectedCourseCategories.add(category);
-            } else {
-              selectedCourseCategories.delete(category);
-            }
-          }
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "course-type-filter";
+        radio.value = isAll ? "__ALL__" : category;
+        const isTour = category === "__GURUDEV__";
+        radio.id = isTour ? "gurudevFilterOption" : "courseFilterOption" + index;
+        if (!isAll && !isTour) radio.dataset.courseCategory = "true";
+        const [pillLabel, pillColor] = COURSE_FILTER_PILLS[radio.value];
+        label.style.setProperty("--filter-color", pillColor);
+        if (!isTour) radio.addEventListener("click", () => {
+          if (document.body?.classList?.contains('gurudev-tour-active')) return;
+          // Clicking the already active individual pill removes its restriction.
+          // All becomes active; the independent Ashram switch is unchanged.
+          if (isAll || categories.length < 2 || selectedCourseCategories.size !== 1 ||
+              !selectedCourseCategories.has(category)) return;
+          selectedCourseCategories = new Set(categories);
           syncCourseFilterCheckboxes(categories);
           renderMarkers({ courseTypeChanged: true });
         });
-        const swatch = document.createElement("span");
-        swatch.className = "course-filter-swatch";
-        swatch.style.backgroundColor = categoryColor;
+        if (!isTour) radio.addEventListener("change", () => {
+          if (!radio.checked) return;
+          // The native radio group always has one active pill.
+          // All still includes every category in the existing filter engine.
+          selectedCourseCategories = isAll ? new Set(categories) : new Set([category]);
+          syncCourseFilterCheckboxes(categories);
+          renderMarkers({ courseTypeChanged: true });
+        });
         const text = document.createElement("span");
-        text.textContent = isAll ? "All" : (COURSE_CATEGORY_LABELS[category] || category);
-        label.appendChild(checkbox);
-        label.appendChild(swatch);
+        text.textContent = pillLabel;
+        label.appendChild(radio);
         label.appendChild(text);
         optionsContainer.appendChild(label);
       };
       addOption("__ALL__", 0, true);
       categories.forEach((category, index) => addOption(category, index + 1));
+      addOption("__GURUDEV__", categories.length + 1);
       syncCourseFilterCheckboxes(categories);
       updateCourseFilterLabel();
     }
 
-    function showAshramCourses() {
-      const active = document.getElementById("ashramCoursesBtn").dataset.active === "true";
-      trackEvent("ashram_courses_click", { enabled: !active });
-      document.getElementById("searchInput").blur();
-      map.closePopup();
-      lastRenderedSearchTerm = null;
-      resetFilters(active ? "" : "Ashram");
-    }
-
-    function resetFilters(search = "") {
+    function resetFilters(search = "", { preserveCourseType = false, preserveDate = false } = {}) {
       document.getElementById("searchInput").value = search;
       delete document.getElementById("searchInput").dataset.resolvedCity;
       closeCitySuggestions();
-      selectedCourseCategories = new Set(COURSE_CATEGORY_ORDER.filter(category => allCourses.some(course => dropdownCourseCategory(course) === category)));
-      activeDateFilter = null;
-      const menu = document.getElementById("courseFilterMenu");
-      const trigger = document.getElementById("courseFilterTrigger");
-      if (menu) menu.querySelectorAll('input[type="checkbox"]').forEach(input => { input.checked = false; });
-      if (menu) menu.classList.remove("open");
-      const filterCard = document.getElementById("courseFilterCard");
-      if (filterCard) filterCard.classList.remove("menu-open");
-      const filterSearch = document.getElementById("courseFilterSearch");
-      if (filterSearch) filterSearch.value = "";
-      if (menu) menu.querySelectorAll(".course-filter-option").forEach(option => { option.style.display = "flex"; });
-      if (trigger) trigger.setAttribute("aria-expanded", "false");
-      if (menu) menu.querySelectorAll('input[type="checkbox"]').forEach(input => { input.checked = input.value === "__ALL__" || selectedCourseCategories.has(input.value); });
+      if (!preserveCourseType) {
+        selectedCourseCategories = new Set(COURSE_CATEGORY_ORDER.filter(category => allCourses.some(course => dropdownCourseCategory(course) === category)));
+      }
+      if (!preserveDate) {
+        activeDateFilter = null;
+        updateDateFilterLabel();
+      }
       updateCourseFilterLabel();
       renderMarkers();
       if (!search) fitIndiaOverview();
+    }
+
+    // Event-scoped corrections cannot leak into unrelated listings.
+    function correctedAshramTeacherSpelling(record, value) {
+      const scoped = VERIFIED_TEACHER_RULES.scoped.filter(rule =>
+        clean(record.event_id) === rule.event_id &&
+        clean(record.ashram_name).toLowerCase() === rule.ashram_name.toLowerCase());
+      return applyVerifiedTeacherRules(value, scoped);
     }
 
     function loadAshramProgrammes(payload, ashrams) {
@@ -7313,7 +7778,7 @@
         const end = clean(record.course_dates?.end);
         return [{
           course_id: "ASHRAM-" + clean(record.event_id),
-          title: clean(record.course_name || record.course_type || "Ashram Programme"),
+          title: canonicalTeacherSpelling(correctedAshramTeacherSpelling(record, record.course_name || record.course_type || "Ashram Programme")),
           ctype: clean(record.course_type),
           start_date: start.split(" ")[0],
           end_date: end.split(" ")[0],
@@ -7327,7 +7792,7 @@
           // title ("AMP with Rishi Vidhyadhar Ji") and leave teacher_name blank.
           // Extract that trailing name so these approved events participate in
           // teacher searches exactly like regular course records.
-          teachers: clean(record.teacher_name || (() => {
+          teachers: correctedAshramTeacherSpelling(record, record.teacher_name || (() => {
             const titleTeachers = (
               (clean(record.course_name || record.title).replace(/\([^)]*\)/g, " ").match(/\bwith\s+(.+?)\s*$/i) || [])[1] || ""
             ).split(/\s*&\s*|\s+and\s+/i)
@@ -7498,7 +7963,7 @@
         const outsideIndiaCount = nonAshramCourses.length - regularIndiaCourses.length;
         console.info(`India-only map: ${regularIndiaCourses.length} regular courses and ${ashramIndiaProgrammes.length} Ashram programmes retained; ${outsideIndiaCount} regular records outside India or with invalid coordinates excluded.`);
         selectableCourseCount = allCourses.filter(course => !!getCoursePresentation(course)).length;
-        populateCourseFilter();
+        updateCourseFilterLabel();
 
         buildCitySuggestionIndex();
         buildPincodeSearchIndex();
@@ -7522,7 +7987,6 @@
 
           // Resolve a unique partial city name to its canonical city immediately,
           // so the map narrows as the user types instead of waiting for full spelling.
-          const typedConsonants = typedCity.replace(/[^a-z]/g, "").replace(/[aeiou]/g, "");
           const teacherSearchKey = smartQuery?.teacher
             ? (smartQuery.teacherAll?.length ? smartQuery.teacherAll : [smartQuery.teacher]).map(name => clean(name).toLowerCase()).sort().join("|")
             : "";
@@ -7540,16 +8004,11 @@
           }
           lastDetectedTeacherSearch = teacherSearchKey;
           if (typedCity.length >= 3 && !hasNonCitySearchIntent(smartQuery) &&
-              !smartQuery?.location && !smartQuery?.locations?.length) {
+              !smartQuery?.location && !smartQuery?.locations?.length && !rankedTeacherSuggestions(typedCity).length) {
             const prefixMatches = citySuggestionIndex.filter(item =>
               item.city.toLocaleLowerCase().startsWith(typedCity)
             );
-            const forgivingMatches = citySuggestionIndex.filter(item => {
-              const city = item.city.toLocaleLowerCase();
-              const consonants = city.replace(/[^a-z]/g, "").replace(/[aeiou]/g, "");
-              return typedConsonants.length >= 3 && consonants.startsWith(typedConsonants);
-            });
-            const candidates = prefixMatches.length ? prefixMatches : forgivingMatches;
+            const candidates = prefixMatches;
             if (candidates.length === 1) citySearchInput.dataset.resolvedCity = candidates[0].city;
           }
           searchDebounceTimer = setTimeout(renderMarkers, 180);
@@ -7900,42 +8359,6 @@
           }
         });
 
-        const courseFilterTrigger = document.getElementById("courseFilterTrigger");
-        const courseFilterMenu = document.getElementById("courseFilterMenu");
-        const courseFilterCard = document.getElementById("courseFilterCard");
-        const closeCourseFilter = () => {
-          courseFilterMenu.classList.remove("open");
-          courseFilterCard.classList.remove("menu-open");
-          courseFilterTrigger.setAttribute("aria-expanded", "false");
-        };
-        // WebKit can leave focus outside the filter after pointer activation.
-        document.addEventListener("keydown", event => {
-          if (event.key !== "Escape" || !courseFilterMenu.classList.contains("open")) return;
-          event.preventDefault();
-          event.stopPropagation();
-          closeCourseFilter();
-          courseFilterTrigger.focus({ preventScroll: true });
-        });
-        courseFilterTrigger.addEventListener("click", () => {
-          const isOpen = courseFilterMenu.classList.toggle("open");
-          courseFilterCard.classList.toggle("menu-open", isOpen);
-          courseFilterTrigger.setAttribute("aria-expanded", String(isOpen));
-          if (isOpen) {
-            citySuggestionsDismissed = true;
-            closeCitySuggestions();
-            // Do not summon the mobile keyboard just by opening the filter.
-            // Users can tap the optional filter-search field when they want to type.
-            const activeElement = document.activeElement;
-            if (activeElement && activeElement !== courseFilterTrigger &&
-                (activeElement.id === "searchInput" || activeElement.id === "courseFilterSearch")) {
-              activeElement.blur();
-            }
-          }
-        });
-        document.addEventListener("click", event => {
-          if (!courseFilterCard.contains(event.target)) closeCourseFilter();
-        });
-
       } catch (error) {
         document.getElementById("stats").textContent =
           "Error loading map data. Please refresh and check the console.";
@@ -7977,8 +8400,17 @@
       if (link) trackEvent("course_share_click", { course_id: link.dataset.courseId });
     }, { capture: true });
 
-    document.getElementById("ashramCoursesBtn").addEventListener("click", showAshramCourses);
+    document.querySelectorAll("#dateFilterCard [data-date-preset]").forEach(button => {
+      button.addEventListener("click", () => applyDatePreset(button.dataset.datePreset));
+    });
+    window.addEventListener("resize",()=>positionCitySuggestionMenu());
+    window.visualViewport?.addEventListener("resize",()=>positionCitySuggestionMenu());
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden && activeDateFilter) renderMarkers({ viewportOnly: true });
+    });
+
     initMap();
+    populateCourseFilter();
     loadCourses();
   </script>
 	  <script>
@@ -7992,6 +8424,7 @@
 <script defer src="course-autocomplete.js"></script>
 <link rel="stylesheet" href="install-prompt.css">
 <script defer src="install-prompt.js"></script>
+<script src="gurudev-tour.js"></script>
 </body>
 </html>
 

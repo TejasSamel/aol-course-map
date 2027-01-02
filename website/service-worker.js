@@ -1,4 +1,4 @@
-const CACHE_NAME = "aol-course-map-v250-production-20270101";
+const CACHE_NAME = "aol-course-map-v304";
 const CACHE_PREFIX = "aol-course-map-";
 const DATA_CACHE = "course-finder-offline-data";
 
@@ -55,6 +55,9 @@ const CORE_ASSETS = [
   "/manifest.json",
   "/india-boundary-national-v1.geojson",
   "/ashram-landmark.jpg",
+  "/favicon.ico",
+  "/icons/favicon-16.png",
+  "/icons/favicon-32.png",
   "/icons/icon-192.png",
   "/icons/icon-512.png",
   "/vendor/leaflet-1.9.4/leaflet.css",
@@ -64,6 +67,10 @@ const CORE_ASSETS = [
   "/vendor/leaflet.markercluster-1.5.3/leaflet.markercluster.js",
   "/vendor/turf-7.3.4/turf.min.js",
   "/map-panda.js",
+  "/gurudev-tour.js",
+  "/gurudev-tour.css",
+  "/gurudev-tour.json",
+  "/gurudev-portrait.jpg",
   "/course-autocomplete.js",
   "/install-prompt.js",
   "/install-prompt.css"
